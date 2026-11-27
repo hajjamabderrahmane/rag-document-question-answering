@@ -1,270 +1,219 @@
-# 🤖 Documentation RAG — Chatbot IA
+# Internship & Career Guidance RAG Assistant
 
-> Système de Retrieval-Augmented Generation pour un chatbot spécialisé en stages et orientation professionnelle.
+A Python command-line assistant that answers questions about internships, applications, and professional development using a **Retrieval-Augmented Generation (RAG)** pipeline.
 
----
+Instead of relying only on a language model's general knowledge, the application retrieves relevant passages from a local document corpus and supplies them as context to the language model before generating an answer.
 
-## 📋 Table des matières
+## Overview
 
-- [Introduction](#introduction)
-- [Structure du projet](#structure-du-projet)
-- [Corpus documentaire](#corpus-documentaire)
-- [Base vectorielle](#base-vectorielle)
-- [Modèle d'embedding](#modèle-dembedding)
-- [Processus d'indexation](#processus-dindexation)
-- [Fonctionnement du chatbot](#fonctionnement-du-chatbot)
-- [Architecture RAG](#architecture-rag)
-- [Tests](#tests)
-- [Conclusion](#conclusion)
+The project brings together:
 
----
+- **Document retrieval:** semantic similarity search over indexed text chunks.
+- **Embeddings:** `sentence-transformers/all-MiniLM-L6-v2` from Hugging Face.
+- **Vector database:** Pinecone.
+- **LLM inference:** Llama 3.1 8B Instant through the Groq API.
+- **Interface:** a simple interactive command-line chat loop.
 
-## Introduction
+The corpus contains **35 text documents** covering topics such as internship applications, CVs, interviews, technical and soft skills, and career preparation.
 
-Ce projet implémente un système **RAG (Retrieval-Augmented Generation)** afin d'améliorer la qualité des réponses d'un chatbot. Le système combine :
+## How it works
 
-- 🗄️ Une base vectorielle **Pinecone**
-- 🔢 Des embeddings **Hugging Face**
-- 🧠 Un modèle LLM via **Groq**
-- 📚 Un corpus documentaire spécialisé
+### 1. Ingestion and indexing
 
-Le chatbot récupère les documents les plus pertinents **avant** de générer une réponse, ce qui réduit les hallucinations et améliore la précision.
+Run `ingest.py` to:
 
----
+1. Load the `.txt` files from the `corpus/` directory.
+2. Split the documents into overlapping chunks (1,000 characters with a 200-character overlap).
+3. Generate 384-dimensional embeddings with `all-MiniLM-L6-v2`.
+4. Create the Pinecone index if it does not already exist.
+5. Store the document chunks and their embeddings in Pinecone.
 
-## Structure du projet
+The Pinecone index is configured with **cosine similarity**. The current configuration uses the index name `rag-index` and the AWS `us-east-1` region.
 
+### 2. Question answering
+
+Run `app.py` to start the interactive assistant. For each question, the application:
+
+1. Converts the question into an embedding.
+2. Retrieves the **three most relevant chunks** from Pinecone.
+3. Adds the retrieved text to the prompt as context.
+4. Sends the prompt to Groq's API using the `llama-3.1-8b-instant` model.
+5. Prints the generated answer in the terminal.
+
+The prompt instructs the model to answer using the retrieved context.
+
+## Architecture
+
+```text
+                  INGESTION
+                      |
+                      v
+             Text files in corpus/
+                      |
+                      v
+              Load and split text
+                      |
+                      v
+             Hugging Face embeddings
+             all-MiniLM-L6-v2 (384D)
+                      |
+                      v
+                Pinecone index
+                      |
+                      |
+                  QUERY TIME
+                      |
+                      v
+               User's question
+                      |
+                      v
+             Embed question and search
+                      |
+                      v
+          Retrieve top 3 relevant chunks
+                      |
+                      v
+          Build context + question prompt
+                      |
+                      v
+             Groq API / Llama 3.1
+                      |
+                      v
+                Generated answer
 ```
-project/
-│
-├── app.py               # Gestion des interactions utilisateur
-├── ingest.py            # Indexation des documents dans Pinecone
-├── corpus/              # Documents texte spécialisés (35 fichiers)
-├── requirements.txt     # Dépendances Python
-└── .env                 # Variables d'environnement (clés API)
+
+## Project structure
+
+```text
+rag-document-question-answering/
+├── app.py              # Interactive command-line RAG assistant
+├── ingest.py           # Loads, chunks, embeds, and indexes documents
+├── corpus/             # 35 source text documents
+├── requirements.txt    # Python dependencies
+├── .env.example        # Template for required environment variables
+├── .gitignore
+└── README.md
 ```
 
----
+## Tech stack
 
-## Corpus documentaire
-
-Le dossier `corpus/` contient **35 fichiers texte** liés au domaine des stages, compétences professionnelles et préparation carrière.
-
-### Exemples de documents
-
-| Fichier | Contenu |
+| Component | Technology |
 |---|---|
-| `candidature_spontanee.txt` | Rédiger une candidature spontanée |
-| `cv_etudiant.txt` | Conseils CV pour étudiants |
-| `entretien_stage.txt` | Préparer un entretien de stage |
-| `lettre_motivation.txt` | Rédiger une lettre de motivation |
-| `stage_data_science.txt` | Stages en Data Science |
-| `stage_ia.txt` | Stages en Intelligence Artificielle |
-| `github_portfolio.txt` | Construire un portfolio GitHub |
-| `linkedin_stage.txt` | Optimiser son profil LinkedIn |
-| `rapport_stage.txt` | Rédiger un rapport de stage |
-| `travail_equipe.txt` | Compétences en travail d'équipe |
+| Language | Python |
+| RAG orchestration and document loading | LangChain |
+| Embedding model | Hugging Face Sentence Transformers |
+| Vector database | Pinecone |
+| Language model | Llama 3.1 8B Instant |
+| LLM API provider | Groq |
+| Environment configuration | python-dotenv |
 
-### Thèmes couverts
+## Getting started
 
-- 📄 Stages & candidatures
-- 🎤 Entretiens professionnels
-- 📝 CV & lettres de motivation
-- 💻 Compétences techniques
-- 🤝 Soft skills
-- 🌐 Domaines informatiques (IA, Data Science…)
-- 🎯 Préparation professionnelle
+### Prerequisites
 
----
+Before running the project, make sure you have:
 
-## Base vectorielle
+- Python 3.10 or newer.
+- A [Pinecone](https://www.pinecone.io/) account and API key.
+- A [Groq](https://console.groq.com/) API key.
+- An internet connection for API access and the initial embedding-model download.
 
-Le projet utilise [**Pinecone**](https://www.pinecone.io) comme base vectorielle.
-
-### Rôle de Pinecone
-
-- Stockage des embeddings
-- Recherche par similarité cosinus
-- Récupération rapide des documents pertinents
-
-### Configuration
-
-```python
-INDEX_NAME = "rag-index"
-dimension  = 384
-metric     = "cosine"
-```
-
----
-
-## Modèle d'embedding
-
-```
-sentence-transformers/all-MiniLM-L6-v2
-```
-
-Ce modèle transforme les textes en vecteurs numériques de **dimension 384**.
-
-### Pourquoi ce modèle ?
-
-| Critère | Détail |
-|---|---|
-| 💸 Coût | Gratuit |
-| ⚡ Vitesse | Rapide |
-| 🪶 Taille | Léger |
-| 🎯 Qualité | Bonne qualité sémantique |
-| 🔗 Compatibilité | Compatible Pinecone (dim. 384) |
-
----
-
-## Processus d'indexation
-
-Le fichier `ingest.py` permet d'indexer automatiquement les documents en 4 étapes.
-
-### 1. Chargement des documents
-
-```python
-loader = DirectoryLoader(
-    "corpus",
-    glob="**/*.txt"
-)
-```
-
-### 2. Découpage en chunks
-
-```python
-RecursiveCharacterTextSplitter(
-    chunk_size=1000,
-    chunk_overlap=200
-)
-```
-
-Chaque document est divisé en petits segments pour améliorer la recherche sémantique.
-
-### 3. Génération des embeddings
-
-```python
-HuggingFaceEmbeddings(
-    model_name="sentence-transformers/all-MiniLM-L6-v2"
-)
-```
-
-### 4. Stockage dans Pinecone
-
-```python
-PineconeVectorStore.from_documents()
-```
-
-> ✅ Après l'exécution de `ingest.py`, tous les documents sont indexés dans la base vectorielle.
-
----
-
-## Fonctionnement du chatbot
-
-Le fichier `app.py` gère les interactions utilisateur selon ce pipeline :
-
-### 1. Réception de la question
-L'utilisateur pose une question en langage naturel.
-
-### 2. Recherche vectorielle
-
-```python
-docs = vectorstore.similarity_search(question, k=3)
-```
-
-Le système récupère les **3 chunks les plus pertinents**.
-
-### 3. Construction du contexte
-Les documents récupérés sont injectés dans le prompt envoyé au LLM.
-
-### 4. Génération de réponse
-
-Le modèle utilisé est **`llama-3.1-8b-instant`** via l'API [Groq](https://groq.com).
-
----
-
-## Architecture RAG
-
-```
-Utilisateur
-     │
-     ▼
-  Question
-     │
-     ▼
-Embedding Question
-(all-MiniLM-L6-v2)
-     │
-     ▼
-Pinecone Similarity Search
-     │
-     ▼
-Récupération des chunks (k=3)
-     │
-     ▼
-Prompt augmenté (contexte + question)
-     │
-     ▼
-LLM — Groq / Llama 3.1 8B
-     │
-     ▼
-  Réponse finale
-```
-
----
-
-## Tests
-
-Le chatbot a été testé avec plusieurs questions représentatives.
-
-### Questions testées
-
-- *Comment préparer un entretien de stage ?*
-- *Quelles sont les compétences soft skills importantes ?*
-- *Comment rédiger une lettre de motivation ?*
-- *Quelle est la différence entre stage PFE et stage d'initiation ?*
-- *Comment améliorer son profil LinkedIn ?*
-
-### Résultats observés
-
-| Critère | Sans RAG | Avec RAG |
-|---|---|---|
-| Précision | ❌ Générique | ✅ Précise |
-| Hallucinations | ⚠️ Fréquentes | ✅ Réduites |
-| Contextualisation | ❌ Absente | ✅ Basée sur le corpus |
-| Pertinence | ❌ Faible | ✅ Élevée |
-
----
-
-## Conclusion
-
-L'intégration du système RAG avec **Pinecone** et **Hugging Face** a permis d'améliorer significativement les performances du chatbot.
-
-Grâce à l'indexation de **35 documents spécialisés**, le chatbot peut répondre efficacement aux questions liées aux stages et à l'orientation professionnelle, avec moins d'hallucinations et plus de pertinence contextuelle.
-
----
-
-## ⚙️ Installation
+### 1. Clone the repository
 
 ```bash
-# Cloner le projet
-git clone <repo-url>
-cd project
+git clone https://github.com/hajjamabderrahmane/rag-document-question-answering.git
+cd rag-document-question-answering
+```
 
-# Installer les dépendances
+### 2. Create and activate a virtual environment
+
+**Windows (Command Prompt):**
+
+```cmd
+python -m venv venv
+venv\Scripts\activate
+```
+
+**macOS / Linux:**
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### 3. Install dependencies
+
+```bash
+python -m pip install --upgrade pip
 pip install -r requirements.txt
+```
 
-# Configurer les variables d'environnement
+### 4. Configure API keys
+
+Copy `.env.example` to a new file named `.env`:
+
+**Windows (Command Prompt):**
+
+```cmd
+copy .env.example .env
+```
+
+**macOS / Linux:**
+
+```bash
 cp .env.example .env
-# Renseigner PINECONE_API_KEY et GROQ_API_KEY dans .env
+```
 
-# Indexer les documents
+Open `.env` and replace the placeholders with your own credentials:
+
+```env
+PINECONE_API_KEY=your_pinecone_api_key
+GROQ_API_KEY=your_groq_api_key
+```
+
+Keep your real `.env` file private. Never commit API keys or other credentials to GitHub.
+
+### 5. Index the corpus
+
+Make sure the Pinecone API key is configured, then run:
+
+```bash
 python ingest.py
+```
 
-# Lancer le chatbot
+This loads the documents from `corpus/`, creates the Pinecone index if needed, and uploads the embedded chunks.
+
+### 6. Start the assistant
+
+```bash
 python app.py
 ```
 
----
+Enter a question in the terminal. Type `exit` or `quit` to stop the application.
 
-*Projet RAG — Chatbot IA spécialisé en stages et orientation professionnelle.*
+## Configuration notes
+
+The current implementation defines the following settings in the Python files:
+
+- Pinecone index: `rag-index`
+- Embedding model: `sentence-transformers/all-MiniLM-L6-v2`
+- Embedding dimension: `384`
+- Similarity metric: `cosine`
+- Chunk size: `1000` characters
+- Chunk overlap: `200` characters
+- Retrieved chunks per question: `3`
+- Groq model: `llama-3.1-8b-instant`
+
+If you change the embedding model or its vector dimension, make sure the Pinecone index configuration matches.
+
+## Notes and limitations
+
+- This is a command-line prototype; it does not currently include a web interface.
+- Pinecone and Groq credentials are required to run the full pipeline.
+- The first run may take longer because the embedding model needs to be downloaded.
+- The quality of retrieved context and generated answers depends on the content and coverage of the corpus.
+- The corpus should contain only documents you are permitted to share and publish.
+
+## License
+
+No license has been specified for this repository yet.
