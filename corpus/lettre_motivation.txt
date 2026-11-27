@@ -1,0 +1,81 @@
+LA LETTRE DE MOTIVATION : GUIDE COMPLET
+=========================================
+
+La lettre de motivation accompagne votre CV lors d'une candidature. Elle permet de vous présenter, d'expliquer votre intérêt pour le poste et l'entreprise, et de convaincre le recruteur de vous rencontrer.
+
+FORMAT ET PRÉSENTATION
+-----------------------
+- Longueur : 1 page maximum (environ 300 à 400 mots)
+- Format : PDF recommandé
+- Police classique et lisible (même que le CV si possible)
+- Structure en 3 paragraphes (classique) ou 4 paragraphes (développé)
+- En-tête avec vos coordonnées et celles du destinataire
+- Date et objet clairement indiqués
+
+STRUCTURE DE LA LETTRE DE MOTIVATION
+--------------------------------------
+
+EN-TÊTE
+[Votre Prénom NOM]
+[Adresse | Téléphone | Email]
+[Date]
+
+[Nom de l'entreprise]
+[À l'attention de : Prénom NOM, poste]
+[Adresse de l'entreprise]
+
+Objet : Candidature pour un stage en [domaine] – [Durée souhaitée]
+
+INTRODUCTION (Accroche)
+Objectif : capter l'attention du recruteur dès les premières lignes
+- Mentionner le poste et comment vous en avez eu connaissance
+- Exprimer clairement votre motivation principale
+- Éviter les formules banales comme "Je me permets de vous soumettre ma candidature..."
+- Exemple d'accroche : "Passionné par l'intelligence artificielle et ses applications industrielles, je recherche un stage de fin d'études pour mettre en pratique mes compétences en machine learning au sein d'une entreprise innovante comme [Nom de l'entreprise]."
+
+PARAGRAPHE 1 : POURQUOI MOI ? (Votre profil)
+- Résumez votre formation et vos compétences clés
+- Citez 2 à 3 expériences ou réalisations concrètes en lien avec le poste
+- Utilisez des exemples précis plutôt que des généralités
+- Mettez en avant votre valeur ajoutée pour l'entreprise
+
+PARAGRAPHE 2 : POURQUOI VOUS ? (L'entreprise)
+- Montrez que vous connaissez l'entreprise (activité, valeurs, projets récents)
+- Expliquez pourquoi cette entreprise en particulier vous intéresse
+- Faites le lien entre les besoins de l'entreprise et vos compétences
+- Cela prouve que votre candidature est ciblée et sincère
+
+PARAGRAPHE 3 : POURQUOI MAINTENANT ? (La conclusion)
+- Réaffirmez votre intérêt et votre disponibilité
+- Proposez un entretien de manière proactive
+- Formule de politesse professionnelle
+- Exemple : "Disponible à partir du [date], je serais ravi de vous rencontrer lors d'un entretien pour discuter de ma candidature. Dans l'attente de votre réponse, je reste à votre disposition pour tout complément d'information."
+
+FORMULE DE POLITESSE
+"Je vous prie d'agréer, Madame/Monsieur, l'expression de mes sincères salutations."
+ou
+"Veuillez recevoir, Madame/Monsieur, mes cordiales salutations."
+
+[Signature]
+
+CONSEILS DE RÉDACTION
+----------------------
+- Personnaliser absolument chaque lettre (le recruteur détecte les lettres génériques)
+- Commencer les phrases par "Je" avec modération — varier la construction
+- Éviter les répétitions avec le CV (la lettre complète, ne répète pas)
+- Faire relire par un tiers pour la clarté et l'orthographe
+- Adopter un ton dynamique et professionnel, pas trop formel
+
+ERREURS À ÉVITER
+-----------------
+- Copier-coller une lettre générique sans personnalisation
+- Se concentrer uniquement sur ce que l'entreprise peut vous apporter
+- Utiliser des formules creuses ("je suis motivé, sérieux, dynamique")
+- Faire des fautes d'orthographe ou de grammaire
+- Dépasser une page
+- Mentionner le nom d'une autre entreprise par erreur (fréquent avec les copier-coller !)
+
+EXEMPLE D'ERREUR FRÉQUENTE
+----------------------------
+MAUVAIS : "Je suis étudiant sérieux et motivé, avec de grandes qualités relationnelles."
+BON : "Au cours de mon stage chez XYZ, j'ai coordonné une équipe de 4 personnes pour livrer un projet web dans les délais, ce qui a renforcé ma capacité à travailler en équipe et à gérer les priorités."

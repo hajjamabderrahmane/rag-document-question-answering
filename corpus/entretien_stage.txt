@@ -1,0 +1,88 @@
+L'ENTRETIEN DE STAGE : GUIDE DE PRÉPARATION
+============================================
+
+L'entretien est l'étape décisive du processus de recrutement. Une bonne préparation est la clé du succès. Voici tout ce que vous devez savoir pour aborder votre entretien de stage avec confiance.
+
+TYPES D'ENTRETIENS
+------------------
+1. Entretien téléphonique : court (15–30 min), souvent premier contact, présélection
+2. Entretien vidéo (Teams, Zoom, Google Meet) : de plus en plus courant, même enjeu qu'en présentiel
+3. Entretien en présentiel : le plus formel, souvent avec 1 à 3 interlocuteurs
+4. Entretien panel : face à plusieurs recruteurs en même temps
+5. Entretien technique : inclut un test ou une mise en situation pratique
+
+AVANT L'ENTRETIEN : LA PRÉPARATION
+------------------------------------
+1. Rechercher l'entreprise en profondeur
+   - Activité principale, produits/services, marchés
+   - Taille, effectifs, implantations géographiques
+   - Actualités récentes (presse, LinkedIn, site officiel)
+   - Culture d'entreprise et valeurs affichées
+   - Concurrents principaux
+
+2. Analyser l'offre de stage
+   - Lire attentivement la description du poste
+   - Identifier les compétences demandées
+   - Préparer des exemples concrets qui correspondent
+
+3. Préparer votre présentation personnelle
+   - Avoir une version claire de votre parcours (2 à 3 minutes)
+   - Préparer la réponse à "Parlez-moi de vous"
+   - Connaître votre CV par cœur
+
+4. Préparer des questions à poser
+   - Sur les missions, l'équipe, les projets
+   - Sur les attentes du maître de stage
+   - Ne jamais arriver sans questions (signe de désintérêt)
+
+5. Préparer la logistique
+   - Confirmer l'adresse et le mode d'accès
+   - Prévoir d'arriver 10 minutes en avance
+   - Choisir une tenue professionnelle adaptée
+
+PENDANT L'ENTRETIEN
+--------------------
+Communication non verbale :
+- Poignée de main ferme et assurée (ou salutation adaptée)
+- Maintenir le contact visuel sans fixer
+- Se tenir droit, sans croiser les bras
+- Sourire naturellement
+
+Communication verbale :
+- Parler clairement, sans trop vite
+- Écouter attentivement avant de répondre
+- Utiliser des exemples concrets (méthode STAR : Situation, Tâche, Action, Résultat)
+- Rester positif même lorsqu'on évoque des difficultés
+
+Gestion des questions difficiles :
+- "Quelles sont vos faiblesses ?" → citez une vraie faiblesse que vous travaillez à améliorer
+- "Où vous voyez-vous dans 5 ans ?" → soyez ambitieux mais réaliste
+- Silence inconfortable → prenez le temps de réfléchir avant de répondre
+
+APRÈS L'ENTRETIEN
+-----------------
+- Envoyer un email de remerciement dans les 24h
+- Mentionner un point précis discuté pendant l'entretien
+- Réaffirmer votre motivation
+- Demander le délai de réponse si ce n'est pas précisé
+
+ERREURS À ÉVITER
+-----------------
+- Arriver en retard sans prévenir
+- Ne pas avoir fait de recherches sur l'entreprise
+- Parler en mal d'un ancien employeur ou professeur
+- Interrompre le recruteur
+- Ne pas poser de questions à la fin
+- Mentir sur ses compétences ou expériences
+- Vérifier son téléphone pendant l'entretien
+
+LA MÉTHODE STAR POUR RÉPONDRE AUX QUESTIONS
+---------------------------------------------
+La méthode STAR aide à structurer vos réponses aux questions comportementales :
+- S (Situation) : Décrivez le contexte
+- T (Tâche) : Expliquez votre rôle et la mission
+- A (Action) : Décrivez ce que vous avez fait concrètement
+- R (Résultat) : Partagez le résultat obtenu (quantifié si possible)
+
+Exemple : "Parlez-moi d'un projet que vous avez mené en équipe."
+"Lors de mon projet de fin de semestre (S), j'étais chargé de développer le module de paiement d'une application e-commerce (T). J'ai coordonné les tâches entre 4 développeurs et mis en place des réunions hebdomadaires (A). Nous avons livré le projet en avance avec un taux de bug de moins de 2% (R)."

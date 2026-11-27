@@ -1,0 +1,113 @@
+STAGE EN CYBERSÉCURITÉ
+========================
+
+La cybersécurité est l'un des secteurs en plus forte croissance dans le domaine informatique. Les entreprises de toutes tailles recherchent des profils qualifiés pour protéger leurs systèmes et données.
+
+LE SECTEUR DE LA CYBERSÉCURITÉ
+--------------------------------
+Face à l'augmentation des cyberattaques, la demande en professionnels de la sécurité informatique est très forte. Le stage en cybersécurité offre une excellente opportunité d'entrer dans ce domaine.
+
+Types d'entreprises qui recrutent :
+- ESN spécialisées en sécurité (Thales, Orange Cyberdefense, Airbus CyberSecurity)
+- SSII avec département sécurité
+- Grandes entreprises avec équipe SOC interne (banques, assurances, télécoms)
+- Agences gouvernementales et institutions publiques
+- Éditeurs de solutions de sécurité
+- Cabinets de conseil en cybersécurité
+- Startups innovantes (MDR, XDR, CASB)
+
+SOUS-DOMAINES DE LA CYBERSÉCURITÉ
+-----------------------------------
+1. Sécurité offensive (Red Team, Pentest) : tests d'intrusion, identification des vulnérabilités
+2. Sécurité défensive (Blue Team, SOC) : surveillance, détection des attaques, réponse aux incidents
+3. Sécurité applicative : audit de code, sécurité des API, DevSecOps
+4. Sécurité des réseaux : pare-feu, VPN, IDS/IPS, segmentation réseau
+5. Gouvernance, Risques et Conformité (GRC) : ISO 27001, RGPD, DORA
+6. Forensique numérique : analyse post-incident, récupération de preuves
+7. Cryptographie : protocoles, PKI, chiffrement
+
+COMPÉTENCES TECHNIQUES ATTENDUES
+----------------------------------
+
+Bases obligatoires :
+- Systèmes Linux (administration, ligne de commande) — indispensable
+- Réseaux : protocoles TCP/IP, DNS, HTTP, SSL/TLS, VPN
+- Programmation : Python (scripts de sécurité), Bash
+- Notions de cryptographie (symétrique, asymétrique, hash)
+
+Pour la sécurité offensive :
+- OWASP Top 10 (vulnérabilités web principales)
+- Outils : Nmap, Burp Suite, Metasploit, Wireshark, Nessus
+- Techniques : SQL injection, XSS, CSRF, buffer overflow
+- Plateformes d'entraînement : TryHackMe, HackTheBox
+- Notions de reverse engineering
+
+Pour la sécurité défensive :
+- SIEM : Splunk, IBM QRadar, Microsoft Sentinel
+- EDR / XDR : CrowdStrike, SentinelOne
+- Analyse de logs et corrélation d'événements
+- Framework MITRE ATT&CK
+- Gestion des incidents (NIST, SANS)
+
+Pour la sécurité applicative :
+- Revue de code sécurisé
+- Analyse statique (SAST) et dynamique (DAST)
+- OWASP Top 10 et SANS 25
+- Outils : SonarQube, Checkmarx, OWASP ZAP
+
+Gouvernance et conformité :
+- ISO/IEC 27001 et 27002
+- RGPD (règlement général sur la protection des données)
+- Évaluation des risques (EBIOS RM, ISO 27005)
+- PCI DSS (secteur financier)
+
+CERTIFICATIONS VALORISÉES
+--------------------------
+Débutants :
+- CompTIA Security+ (très reconnu, accessible aux débutants)
+- Certified Ethical Hacker (CEH)
+- Google Cybersecurity Certificate (Coursera)
+
+Intermédiaires/Avancés :
+- OSCP (Offensive Security Certified Professional) — pentest
+- CISSP (Certified Information Systems Security Professional)
+- CISM (Certified Information Security Manager)
+- ISO 27001 Lead Implementer / Lead Auditor
+
+MISSIONS TYPIQUES EN STAGE CYBERSÉCURITÉ
+------------------------------------------
+- Participation à des tests d'intrusion sur des systèmes internes
+- Analyse de logs et surveillance du SOC
+- Audit de la sécurité d'une application web
+- Rédaction de politiques de sécurité
+- Veille sur les vulnérabilités et menaces (CVE, bulletins CERT)
+- Réponse à des incidents de sécurité
+- Sensibilisation des employés à la sécurité
+- Participation à des exercices de simulation (Red/Blue Team)
+
+COMMENT SE PRÉPARER
+--------------------
+1. Linux obligatoire : maîtriser la ligne de commande (cours sur OverTheWire : Bandit)
+2. Réseau : apprendre TCP/IP, DNS, HTTP/HTTPS en profondeur
+3. Pratiquer sur TryHackMe ou HackTheBox (plateformes gamifiées)
+4. Comprendre les principales vulnérabilités web (OWASP)
+5. Passer la CompTIA Security+ ou une certification équivalente
+6. Créer un lab virtuel chez soi pour pratiquer (VirtualBox, Kali Linux)
+7. Suivre la veille sécurité (Twitter, blog SANS, CVEdetails)
+
+RESSOURCES D'APPRENTISSAGE
+----------------------------
+- TryHackMe.com (parcours guidés, excellent pour débuter)
+- HackTheBox.eu (plus avancé, machines réelles à hacker)
+- OverTheWire.org (challenges Linux et sécurité)
+- OWASP WebGoat (applications volontairement vulnérables pour s'entraîner)
+- YouTube : TCM Security, IppSec, John Hammond
+- SANS Reading Room (articles techniques gratuits)
+
+ÉTHIQUE EN CYBERSÉCURITÉ
+--------------------------
+La cybersécurité offensive ne s'exerce JAMAIS sans autorisation explicite.
+- Toujours opérer dans un cadre légal défini (convention de stage, contrat)
+- Les tests d'intrusion nécessitent une autorisation écrite formelle
+- Ne jamais utiliser les compétences acquises de manière malveillante
+- L'éthique est un critère de recrutement essentiel dans ce secteur

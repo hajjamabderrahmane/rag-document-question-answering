@@ -1,0 +1,85 @@
+LA CANDIDATURE SPONTANÉE
+==========================
+
+La candidature spontanée consiste à postuler auprès d'une entreprise sans qu'une offre de stage ait été publiée. C'est une démarche proactive qui peut s'avérer très efficace.
+
+POURQUOI FAIRE UNE CANDIDATURE SPONTANÉE ?
+-------------------------------------------
+- Accéder à des offres non publiées (le "marché caché" représente 30 à 50% des recrutements)
+- Se démarquer des autres candidats
+- Montrer de l'initiative et de la proactivité
+- Cibler précisément les entreprises qui vous intéressent
+- Obtenir des réponses plus rapides dans les petites structures
+
+IDENTIFIER LES ENTREPRISES CIBLES
+------------------------------------
+1. Définissez vos critères : secteur, taille, localisation, technologies utilisées
+2. Constituez une liste d'entreprises cibles (50 à 100 pour une recherche sérieuse)
+3. Sources pour trouver des entreprises :
+   - Annuaires sectoriels et Chambres de Commerce
+   - LinkedIn (recherche par secteur et localisation)
+   - Google Maps (entreprises locales)
+   - Presse spécialisée du secteur
+   - Recommandations de professeurs ou anciens étudiants
+
+TROUVER LE BON INTERLOCUTEUR
+------------------------------
+Ne pas envoyer à info@entreprise.com ou contact@entreprise.com !
+Trouvez le bon contact :
+- Responsable RH / Directeur des Ressources Humaines
+- Responsable du service concerné (ex : Directeur Technique si stage informatique)
+- Chef de projet ou manager direct
+Méthodes pour trouver le nom :
+- Site web de l'entreprise (section "Équipe" ou "À propos")
+- LinkedIn (cherchez le nom de l'entreprise + poste RH ou manager)
+- Appel téléphonique direct à la standardiste pour demander le bon interlocuteur
+
+STRUCTURE D'UNE CANDIDATURE SPONTANÉE RÉUSSIE
+-----------------------------------------------
+1. Email personnalisé et ciblé (voir guide email_candidature.txt)
+2. CV adapté et à jour
+3. Lettre de motivation spécifique à l'entreprise (pas générique !)
+
+PERSONNALISER SA CANDIDATURE
+------------------------------
+Pour chaque entreprise :
+- Cherchez leurs actualités récentes (presse, LinkedIn, blog)
+- Identifiez leurs projets en cours ou besoins potentiels
+- Mentionnez un élément précis dans votre lettre ou email
+- Montrez que vous apportez une solution à un problème concret
+
+SUIVI DE LA CANDIDATURE SPONTANÉE
+-----------------------------------
+La relance est encore plus importante pour les candidatures spontanées :
+1. Envoi de la candidature (J)
+2. Si pas de réponse, relance par email (J+7 à J+10)
+3. Si toujours pas de réponse, appel téléphonique (J+14)
+4. Si refus ou pas de besoin actuel, demandez si vous pouvez les recontacter dans 3 mois
+
+EXEMPLE DE SCRIPT D'APPEL DE RELANCE
+--------------------------------------
+"Bonjour, je m'appelle [Prénom NOM], étudiant en [Formation] à [École]. J'ai envoyé une candidature pour un stage en [domaine] il y a une semaine. Pourriez-vous me dire si elle a bien été reçue et s'il serait possible d'en discuter brièvement ?"
+
+SECTEURS OÙ LA CANDIDATURE SPONTANÉE FONCTIONNE BIEN
+-------------------------------------------------------
+- Startups et PME (moins de processus formels)
+- Secteurs en tension (informatique, ingénierie, santé)
+- Agences (web, communication, conseil)
+- Entreprises locales sans service RH structuré
+
+ORGANISER SA DÉMARCHE
+-----------------------
+Créez un tableau de suivi avec :
+- Nom de l'entreprise
+- Contact ciblé et coordonnées
+- Date d'envoi
+- Canal utilisé (email, LinkedIn, téléphone)
+- Réponse obtenue
+- Relance prévue
+
+CONSEILS AVANCÉS
+-----------------
+- Adaptez vos candidatures au secteur (vocabulaire, références)
+- Envoyez par petites séries (10–15 par semaine) pour pouvoir suivre chacune
+- Après un refus, remerciez et demandez si vous pouvez être recommandé ailleurs
+- Certains recruteurs conservent les candidatures spontanées pour de futures opportunités — rappeler peut être payant 3 à 6 mois plus tard

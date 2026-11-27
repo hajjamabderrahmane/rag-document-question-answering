@@ -1,0 +1,100 @@
+STAGE EN INTELLIGENCE ARTIFICIELLE
+=====================================
+
+L'Intelligence Artificielle (IA) est l'un des domaines les plus dynamiques et les plus porteurs du moment. Un stage en IA peut vous positionner à la pointe de l'innovation technologique.
+
+QU'EST-CE QU'UN STAGE EN IA ?
+-------------------------------
+Un stage en Intelligence Artificielle peut couvrir plusieurs sous-domaines :
+- Machine Learning (ML) : algorithmes qui apprennent à partir de données
+- Deep Learning (DL) : réseaux de neurones artificiels profonds
+- Traitement du Langage Naturel (NLP / TALN) : texte, chatbots, traduction
+- Computer Vision (CV) : reconnaissance d'images et vidéos
+- IA générative : LLMs, génération d'images, de texte
+- IA embarquée (Edge AI) : IA sur dispositifs légers
+- MLOps : déploiement et maintenance des modèles en production
+
+COMPÉTENCES REQUISES
+---------------------
+
+Fondamentaux mathématiques :
+- Algèbre linéaire (matrices, vecteurs, décompositions)
+- Calcul différentiel (gradient, dérivées — essentiel pour la rétropropagation)
+- Probabilités et statistiques (distributions, lois, tests)
+- Optimisation (descente de gradient, Adam, RMSprop)
+
+Programmation :
+- Python : niveau intermédiaire à avancé
+- Maîtrise des librairies data : NumPy, Pandas, Matplotlib
+- Deep Learning : PyTorch (recommandé) ou TensorFlow/Keras
+- Scikit-learn pour le ML classique
+
+Deep Learning :
+- Réseaux de neurones convolutifs (CNN) : vision par ordinateur
+- Réseaux récurrents (RNN, LSTM, GRU) : données séquentielles
+- Transformers et Attention : architecture dominante en NLP et vision
+- Architectures : ResNet, BERT, GPT, ViT
+- Techniques : transfer learning, fine-tuning, data augmentation
+
+NLP spécifique :
+- Tokenisation, embeddings (Word2Vec, GloVe, BERT)
+- Modèles de langage pré-entraînés (BERT, GPT, LLaMA, Mistral)
+- Fine-tuning de modèles pré-entraînés
+- RAG (Retrieval-Augmented Generation) — très en vogue
+- Évaluation NLP (BLEU, ROUGE, perplexité)
+
+Outils MLOps et production :
+- MLflow ou Weights & Biases (suivi des expériences)
+- Docker (containerisation des modèles)
+- FastAPI (déploiement d'API de modèles)
+- Hugging Face (bibliothèque et hub de modèles)
+- Notions de cloud : AWS SageMaker, Google AI Platform, Azure ML
+
+MISSIONS TYPIQUES EN STAGE IA
+-------------------------------
+- Implémentation et entraînement d'un modèle de ML/DL sur un dataset spécifique
+- Fine-tuning d'un modèle pré-entraîné (ex : fine-tuner BERT pour une tâche spécifique)
+- Comparaison et évaluation de plusieurs approches
+- Développement d'un système de recommandation
+- Création d'un chatbot ou assistant intelligent
+- Développement d'un pipeline de traitement de données pour l'IA
+- Optimisation d'un modèle existant (performance, vitesse, précision)
+- Déploiement d'un modèle via API
+
+COMMENT SE PRÉPARER
+--------------------
+1. Bases solides en mathématiques et Python
+2. Suivre le cours Deep Learning Specialization (Coursera, Andrew Ng)
+3. Pratiquer sur Kaggle avec des compétitions de ML/DL
+4. Expérimenter avec Hugging Face (modèles pré-entraînés)
+5. Réaliser au moins un projet complet : données → modèle → évaluation → démo
+6. Contribuer à des projets open source en IA si possible
+
+RESSOURCES D'APPRENTISSAGE
+----------------------------
+- Deep Learning Specialization (Coursera) — référence absolue
+- Fast.ai (approche pratique du DL)
+- Hugging Face Course (NLP et transformers)
+- Papers With Code (articles + implémentations)
+- Andrej Karpathy (YouTube) : cours Neural Networks: Zero to Hero
+- Towards Data Science + Medium
+- arXiv.org (accès aux derniers articles de recherche)
+
+TENDANCES ACTUELLES EN IA (2024-2025)
+---------------------------------------
+- LLMs et IA générative (ChatGPT, Llama, Mistral)
+- RAG (Retrieval-Augmented Generation)
+- Agents IA autonomes
+- IA multimodale (texte + image + son)
+- IA responsable et explicable (Explainable AI)
+- Small Language Models (SLM) pour l'edge computing
+- IA dans le code (GitHub Copilot, Cursor)
+
+CONSEILS POUR RÉUSSIR UN STAGE IA
+------------------------------------
+- Comprendre le problème métier avant de choisir une approche technique
+- Lire les articles de recherche liés à votre sujet (Google Scholar, arXiv)
+- Documenter soigneusement vos expériences et résultats
+- Ne pas ignorer les baselines simples avant les modèles complexes
+- Rester humble : l'IA échoue souvent, et c'est normal
+- Partager vos travaux sur GitHub pour votre portfolio

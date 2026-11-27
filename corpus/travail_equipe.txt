@@ -1,0 +1,113 @@
+LE TRAVAIL EN ÉQUIPE EN STAGE
+===============================
+
+Le travail en équipe est au cœur de la vie professionnelle. En stage, savoir collaborer efficacement avec ses collègues est aussi important que les compétences techniques.
+
+POURQUOI LE TRAVAIL EN ÉQUIPE EST FONDAMENTAL
+----------------------------------------------
+- La quasi-totalité des projets professionnels implique plusieurs personnes
+- Les entreprises valorisent fortement l'esprit collaboratif
+- Un stagiaire qui s'intègre bien dans une équipe est plus efficace et plus épanoui
+- Les compétences relationnelles développées en stage sont transférables partout
+- Le réseau que vous construisez avec vos collègues est précieux pour l'avenir
+
+LES BASES DU TRAVAIL EN ÉQUIPE
+--------------------------------
+
+1. ÉCOUTE ACTIVE
+   - Écouter vraiment avant de répondre ou d'agir
+   - Montrer de l'intérêt pour les idées des autres
+   - Ne pas interrompre, même si vous avez déjà la solution
+   - Confirmer que vous avez compris : "Si je comprends bien, tu veux que..."
+
+2. COMMUNICATION CLAIRE
+   - Exprimer clairement vos besoins et vos blocages
+   - Ne pas supposer que les autres savent ce que vous faites
+   - Partager régulièrement votre avancement avec l'équipe
+   - Poser des questions sans hésiter (pas de question stupide en équipe professionnelle)
+
+3. FIABILITÉ
+   - Respecter les délais que vous vous êtes engagé à tenir
+   - Prévenir à l'avance si vous ne pouvez pas tenir un délai
+   - Être présent et ponctuel
+   - Faire ce que vous dites
+
+4. FLEXIBILITÉ
+   - Accepter que les décisions collectives ne correspondent pas toujours à votre avis
+   - Adapter votre façon de travailler aux besoins du projet
+   - Rester ouvert aux nouvelles approches proposées par l'équipe
+
+5. CONTRIBUTION PROACTIVE
+   - Proposer son aide avant qu'on vous la demande
+   - Partager les informations utiles à l'ensemble de l'équipe
+   - Signaler les problèmes que vous repérez, même s'ils ne vous concernent pas directement
+
+VOTRE PLACE EN TANT QUE STAGIAIRE DANS L'ÉQUIPE
+-------------------------------------------------
+En tant que stagiaire, votre position est particulière :
+- Vous arrivez avec peu d'expérience : adoptez une posture d'apprentissage
+- Vous apportez aussi une valeur ajoutée : regard neuf, nouvelles compétences, énergie
+- Vous n'êtes pas là pour tout révolutionner : comprendre avant de suggérer
+- Votre avis compte : n'hésitez pas à partager vos idées de manière constructive
+
+LES PREMIÈRES SEMAINES EN ÉQUIPE
+----------------------------------
+Semaine 1 :
+- Observer, écouter, s'adapter
+- Apprendre les prénoms et les rôles de chacun
+- Comprendre la dynamique de l'équipe (qui décide quoi, comment on communique)
+- Être souriant, disponible, poli
+
+Semaines 2-3 :
+- Commencer à participer aux discussions
+- Proposer votre aide sur des tâches précises
+- Poser des questions pour mieux comprendre les projets en cours
+
+À partir de la 4ème semaine :
+- Prendre plus d'initiative
+- Contribuer activement aux réunions
+- Partager vos avancées sans qu'on vous le demande
+
+GÉRER LES CONFLITS EN ÉQUIPE
+------------------------------
+Les tensions existent dans toutes les équipes. Comment les gérer :
+1. Rester calme et professionnel en toutes circonstances
+2. Ne pas prendre les critiques professionnelles personnellement
+3. En cas de désaccord : exprimer son point de vue avec des faits, pas des émotions
+4. Ne pas participer aux conflits entre collègues — rester neutre
+5. Si un problème persiste, en parler avec votre maître de stage en privé
+
+OUTILS COLLABORATIFS COURANTS
+-------------------------------
+- Gestion de version : Git + GitHub/GitLab (indispensable en informatique)
+- Gestion de projet : Jira, Trello, Asana, Notion
+- Communication : Slack, Microsoft Teams
+- Partage de fichiers : Google Drive, SharePoint, OneDrive
+- Documentation : Confluence, Notion, Google Docs partagés
+- Réunions : Zoom, Teams, Google Meet
+
+LES RÉUNIONS D'ÉQUIPE : GUIDE PRATIQUE
+----------------------------------------
+Réunion quotidienne (Daily Scrum) :
+- Durée : 15 minutes maximum
+- Tour de table : ce que j'ai fait hier / ce que je fais aujourd'hui / mes blocages
+- Format debout pour rester court
+- Ne pas déborder sur les détails techniques
+
+Réunion de sprint / hebdomadaire :
+- Bilan de la semaine / du sprint
+- Planification de la semaine suivante
+- Identification des risques et obstacles
+
+Retrospective :
+- Ce qui a bien fonctionné
+- Ce qui peut être amélioré
+- Actions concrètes pour la prochaine période
+
+CONSEILS POUR BIEN TRAVAILLER EN ÉQUIPE
+-----------------------------------------
+- Célébrez les succès collectifs, même petits
+- Reconnaissez la contribution de vos collègues
+- Soyez généreux dans le partage de vos connaissances
+- Gardez un état d'esprit positif même dans les moments difficiles
+- Construisez de vraies relations professionnelles — certains collègues de stage deviennent des contacts précieux pour toute la vie

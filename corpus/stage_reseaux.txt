@@ -1,0 +1,112 @@
+STAGE EN RÉSEAUX INFORMATIQUES
+================================
+
+Le domaine des réseaux est un pilier fondamental de l'informatique. Un stage en réseaux permet d'acquérir des compétences très concrètes et très demandées par les entreprises.
+
+LE SECTEUR DES RÉSEAUX ET TÉLÉCOMMUNICATIONS
+----------------------------------------------
+Les réseaux informatiques désignent l'ensemble des équipements et protocoles permettant la communication entre systèmes informatiques. C'est un secteur toujours en évolution (5G, SD-WAN, cloud networking, WiFi 6/7).
+
+Types d'entreprises qui recrutent :
+- Opérateurs télécoms (Orange, SFR, Maroc Telecom, Ooredoo)
+- ESN spécialisées en infrastructure (Econocom, SCC, Computacenter)
+- Grandes entreprises avec département IT infrastructure
+- Datacenters et hébergeurs
+- Intégrateurs réseau (Cisco Partners, Juniper Partners)
+- Administrations publiques et collectivités
+- Hôpitaux, universités (gros consommateurs d'infrastructure réseau)
+
+SOUS-DOMAINES DES RÉSEAUX
+---------------------------
+1. Réseaux LAN/WAN : architecture réseau d'entreprise
+2. Administration réseau : configuration et maintenance des équipements
+3. Télécommunications : MPLS, VLAN, QoS
+4. Réseaux sans fil : WiFi, 4G/5G, Bluetooth
+5. Cloud Networking : réseaux virtuels sur AWS, Azure, GCP
+6. SD-WAN (Software-Defined WAN) : réseaux définis logiciellement
+7. VoIP et communications unifiées
+8. Sécurité réseau : firewalls, IDS/IPS, VPN
+
+COMPÉTENCES TECHNIQUES ATTENDUES
+----------------------------------
+
+Fondamentaux obligatoires :
+- Modèle OSI (7 couches) et modèle TCP/IP : comprendre chaque couche
+- Protocoles essentiels : IP, TCP, UDP, ICMP, ARP, DNS, DHCP, HTTP/S, FTP, SSH, SMTP
+- Adressage IP : IPv4 (classes, masques, sous-réseaux, CIDR), notions IPv6
+- Routage : statique et dynamique (OSPF, EIGRP, BGP notions)
+- Commutation : VLAN, STP, agrégation de liens (LACP)
+
+Équipements réseau :
+- Switches : configuration Cisco IOS ou équivalent
+- Routeurs : configuration, tables de routage
+- Firewalls : règles ACL, NAT/PAT
+- Points d'accès WiFi
+
+Outils d'administration :
+- Wireshark : capture et analyse de trafic réseau
+- Nmap : scan réseau et inventaire
+- SNMP : supervision réseau
+- Outils de supervision : Nagios, Zabbix, PRTG
+- Simulation : Cisco Packet Tracer, GNS3, EVE-NG
+
+Systèmes :
+- Linux (administration serveur) — indispensable
+- Windows Server : Active Directory, DHCP, DNS, GPO
+- Virtualisation : VMware, Hyper-V
+
+Cloud Networking (niveau avancé) :
+- VPC, subnets, Security Groups (AWS/Azure)
+- Load Balancing, Auto Scaling
+- VPN site-to-site et client
+- CDN (Content Delivery Network)
+
+CERTIFICATIONS VALORISÉES
+--------------------------
+Cisco (les plus reconnues mondialement) :
+- CCNA (Cisco Certified Network Associate) — certification d'entrée très valorisée
+- CCNP (niveau avancé)
+
+Autres certifications :
+- CompTIA Network+ (accessible et reconnu)
+- Juniper JNCIA
+- AWS / Azure Network certifications
+
+MISSIONS TYPIQUES EN STAGE RÉSEAUX
+-------------------------------------
+- Installation et configuration de switches et routeurs
+- Mise en place de VLANs et segmentation réseau
+- Configuration de firewalls et règles de filtrage
+- Surveillance du réseau via outils de supervision (Nagios, Zabbix)
+- Analyse de pannes réseau et diagnostic
+- Déploiement de postes de travail et raccordement réseau
+- Rédaction de documentation technique (topologies, procédures)
+- Participation à des projets de migration ou d'évolution d'infrastructure
+- Tests de performance et optimisation réseau
+
+COMMENT SE PRÉPARER
+--------------------
+1. Passer la certification CCNA (ou au moins préparer le cours)
+2. Pratiquer sur Cisco Packet Tracer (gratuit) ou GNS3
+3. Maîtriser Linux en ligne de commande (configuration réseau sous Linux)
+4. Comprendre en profondeur le modèle TCP/IP
+5. Avoir un lab maison si possible (vieux routeurs/switches récupérés)
+6. Connaître les commandes de base Cisco IOS
+
+RESSOURCES D'APPRENTISSAGE
+----------------------------
+- Cisco Networking Academy (NetAcad.com) — cours gratuits et certifiants
+- Cisco Packet Tracer (simulateur gratuit)
+- YouTube : NetworkChuck, David Bombal, Jeremy's IT Lab (CCNA)
+- Udemy : cours CCNA en français et en anglais
+- Livre "CCNA 200-301 Official Cert Guide" de Wendell Odom
+- TryHackMe (pour la partie sécurité réseau)
+
+CONSEILS POUR RÉUSSIR UN STAGE RÉSEAUX
+----------------------------------------
+- Lire la documentation des équipements avant de toucher quoi que ce soit
+- Toujours sauvegarder la configuration d'un équipement avant de le modifier
+- Documenter chaque intervention (quoi, quand, pourquoi, comment)
+- Ne jamais effectuer de modification en production sans validation du responsable
+- Comprendre pourquoi on fait les choses, pas juste copier des commandes
+- Être méthodique dans le diagnostic de panne (du bas vers le haut du modèle OSI)

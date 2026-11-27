@@ -1,0 +1,109 @@
+STAGE EN DÉVELOPPEMENT WEB
+===========================
+
+Le développement web est l'un des domaines les plus demandeurs en stages. Ce guide vous aide à vous préparer et à réussir un stage dans ce secteur.
+
+LE SECTEUR DU DÉVELOPPEMENT WEB
+---------------------------------
+Le développement web englobe toutes les technologies permettant de créer des sites et applications accessibles via un navigateur. C'est un secteur en forte croissance, avec de nombreuses opportunités de stage.
+
+Types d'entreprises qui recrutent des stagiaires web :
+- Agences web (création de sites pour des clients)
+- Startups SaaS (logiciels en ligne)
+- E-commerce (boutiques en ligne)
+- Grandes entreprises avec présence digitale
+- ESN (Entreprises de Services du Numérique / SSII)
+- Médias en ligne
+
+COMPÉTENCES TECHNIQUES ATTENDUES
+----------------------------------
+
+Frontend (côté client / interface) :
+- HTML5 sémantique
+- CSS3 : Flexbox, Grid, animations, responsive design
+- JavaScript (ES6+) : manipulation du DOM, fetch, async/await
+- Framework JS : React.js (le plus demandé), Vue.js, ou Angular
+- Notion de TypeScript (de plus en plus courant)
+- Outils CSS : Tailwind CSS, Bootstrap, Sass
+- Accessibilité web (WCAG, aria)
+
+Backend (côté serveur / logique) :
+- Au moins un langage backend : Node.js/Express, Python/Django ou Flask, PHP/Laravel
+- Bases de données : SQL (MySQL, PostgreSQL) + NoSQL (MongoDB)
+- API REST : comprendre et créer des API
+- Authentification : JWT, sessions, OAuth
+- Notions de sécurité web (OWASP)
+
+DevOps & Outils :
+- Git obligatoire (GitHub / GitLab)
+- Notion de Docker (de plus en plus attendu)
+- Déploiement basique : Vercel, Netlify, Heroku, VPS
+- Tests : tests unitaires, tests d'intégration (Jest, Vitest)
+
+UX/UI (bonus valorisé) :
+- Comprendre les maquettes Figma
+- Notions de design responsive
+- Attention à l'expérience utilisateur
+
+MISSIONS TYPIQUES EN STAGE WEB
+--------------------------------
+- Développement de nouvelles fonctionnalités sur une application existante
+- Création d'une landing page ou d'un module complet
+- Correction de bugs (très courant en début de stage)
+- Rédaction de tests automatisés
+- Optimisation des performances (temps de chargement, SEO)
+- Intégration de maquettes Figma en code
+- Mise en place d'une API ou connexion à une API externe
+- Participation à des code reviews
+
+PROJETS ACADÉMIQUES À VALORISER
+---------------------------------
+Avant votre stage, avoir sur GitHub :
+- Un projet web fullstack fonctionnel (même simple)
+- Une application avec authentification
+- Un projet avec base de données
+- Idéalement : un portfolio personnel développé par vous-même
+Ces projets prouvent votre capacité à livrer quelque chose de concret.
+
+COMMENT SE PRÉPARER AVANT LE STAGE
+------------------------------------
+1. Maîtriser les bases absolues : HTML, CSS, JS et Git
+2. Choisir un framework et le pratiquer sur des projets personnels
+3. Construire un portfolio sur GitHub
+4. Pratiquer sur des plateformes : Frontend Mentor, freeCodeCamp, The Odin Project
+5. Se familiariser avec les outils courants (VS Code, terminal, DevTools du navigateur)
+
+LES MEILLEURES RESSOURCES D'APPRENTISSAGE
+-------------------------------------------
+- MDN Web Docs (documentation officielle de référence)
+- freeCodeCamp.org (cours gratuits complets)
+- The Odin Project (parcours fullstack gratuit)
+- Scrimba (interactif pour React)
+- OpenClassrooms (en français)
+- YouTube : Traversy Media, Kevin Powell (CSS), Fireship
+
+BONNES PRATIQUES EN STAGE WEB
+-------------------------------
+- Toujours travailler sur une branche Git séparée (jamais directement sur main/master)
+- Écrire du code lisible et commenté
+- Respecter les conventions de nommage de l'équipe
+- Faire des commits réguliers avec des messages clairs
+- Demander une code review avant de merger
+- Documenter votre code et vos décisions techniques
+
+CULTURE TECH À CONNAÎTRE
+-------------------------
+- Méthodes Agile / Scrum (sprints, daily standup, backlog)
+- Semantic versioning (v1.0.0, v1.1.0...)
+- Principes SOLID (bases de la programmation orientée objet)
+- Principes DRY (Don't Repeat Yourself), KISS (Keep It Simple Stupid)
+- Notion de dette technique
+- Accessibilité et performance web
+
+CONSEILS POUR RÉUSSIR SON STAGE WEB
+-------------------------------------
+- Lire la documentation du projet avant de coder
+- Ne pas hésiter à demander des clarifications sur les tickets/issues
+- Tester son code (manuellement d'abord, puis automatiquement)
+- Poser des questions sur les choix architecturaux pour comprendre les décisions passées
+- Garder un œil sur les tendances du secteur (newsletters, Twitter/X tech)

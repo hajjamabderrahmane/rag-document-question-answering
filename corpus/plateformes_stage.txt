@@ -1,0 +1,187 @@
+TITRE : Utiliser LinkedIn, Indeed et les plateformes de recherche de stage
+
+INTRODUCTION
+La recherche de stage passe aujourd'hui en grande partie par les plateformes numériques. LinkedIn, Indeed, et d'autres sites spécialisés sont devenus des outils incontournables pour trouver une offre, entrer en contact avec des recruteurs et postuler efficacement. Ce guide vous explique comment exploiter chaque plateforme au maximum pour décrocher votre stage.
+
+1. LINKEDIN : LA PLATEFORME PROFESSIONNELLE DE RÉFÉRENCE
+
+1.1 Optimiser son profil LinkedIn
+
+Photo de profil :
+- Utilisez une photo professionnelle (fond neutre, tenue correcte, sourire)
+- Évitez les photos de vacances, en groupe ou prises depuis loin
+- La photo doit être récente et vous ressembler
+
+Titre professionnel :
+- Ne mettez pas seulement "Étudiant" : soyez précis
+- Exemple : "Étudiant en Master Informatique | En recherche de stage en Data Science | Python · Machine Learning"
+
+Section "À propos" :
+- Rédigez 3 à 5 lignes qui résument votre parcours, vos compétences et votre objectif
+- Mentionnez le type de stage recherché, la période et le lieu (ou remote)
+- Utilisez des mots-clés liés à votre domaine pour être trouvé par les recruteurs
+
+Expériences et formations :
+- Complétez toutes vos expériences, même les stages courts, les missions bénévoles ou associatives
+- Décrivez chaque expérience avec des résultats concrets si possible
+- Ajoutez vos formations avec les matières principales
+
+Compétences :
+- Ajoutez au moins 10 compétences pertinentes (langages de programmation, outils, soft skills)
+- Demandez à des camarades ou anciens professeurs de valider vos compétences
+- Les compétences validées apparaissent plus haut dans les résultats de recherche
+
+1.2 Chercher des offres de stage sur LinkedIn
+
+- Allez dans l'onglet "Emplois" et tapez "stage" + votre domaine + votre ville
+- Filtrez par : Type de poste (Stage), Date de publication (Dernière semaine), Lieu
+- Activez les alertes d'emploi pour recevoir les nouvelles offres par email
+- Utilisez le filtre "Easy Apply" pour postuler rapidement via LinkedIn
+
+1.3 Le réseau LinkedIn : votre meilleur atout
+
+Contacter des professionnels :
+- Identifiez des professionnels dans votre domaine cible
+- Envoyez une demande de connexion avec un message personnalisé (pas le message par défaut)
+- Exemple de message : "Bonjour [Prénom], étudiant en [formation], je m'intéresse au domaine [domaine]. Votre parcours chez [entreprise] m'inspire beaucoup. Seriez-vous disponible pour un bref échange ?"
+
+Suivre des entreprises :
+- Abonnez-vous aux pages des entreprises qui vous intéressent
+- Commentez et partagez leurs publications pour gagner en visibilité
+- Regardez régulièrement leurs offres d'emploi
+
+La candidature spontanée via LinkedIn :
+- Identifiez le responsable RH ou le directeur technique de l'entreprise visée
+- Envoyez-lui un message direct avec votre CV et une courte présentation
+- Soyez bref, professionnel et précis dans votre demande
+
+2. INDEED : LA PLATEFORME D'OFFRES D'EMPLOI GÉNÉRALISTE
+
+2.1 Utiliser Indeed efficacement
+
+Recherche avancée :
+- Utilisez la barre de recherche principale avec des termes précis : "stage développeur Python Lyon"
+- Utilisez les guillemets pour chercher une expression exacte : "stage data analyst"
+- Filtrez par : Localisation, Type de contrat (Stage), Date d'ajout, Salaire
+
+Créer un compte et uploader son CV :
+- Créez un profil Indeed et uploadez votre CV au format PDF
+- Indeed dispose d'un générateur de CV, mais votre propre CV reste plus efficace
+- Activez la fonction "Candidature rapide" pour postuler en un clic
+
+Alertes d'emploi :
+- Configurez des alertes pour recevoir les nouvelles offres par email ou notification
+- Créez plusieurs alertes avec des termes de recherche différents pour ne rien manquer
+
+2.2 Conseils pour postuler via Indeed
+
+- Lisez attentivement chaque offre avant de postuler
+- Personnalisez votre lettre de motivation pour chaque candidature
+- Vérifiez que le lien de candidature n'est pas redondant avec une autre plateforme
+- Faites un suivi : notez les entreprises où vous avez postulé et relancez après 1-2 semaines
+
+3. AUTRES PLATEFORMES DE RECHERCHE DE STAGE
+
+3.1 Plateformes spécialisées stages et jeunes diplômés
+
+StudentJob (studentjob.fr) :
+- Spécialisée dans les offres pour étudiants et jeunes diplômés
+- Interface simple, nombreuses offres de stages et jobs étudiants
+- Filtre par secteur, durée, lieu et type de poste
+
+Alternance et Stage (alternance.emploi.gouv.fr) :
+- Plateforme officielle du gouvernement français
+- Offres vérifiées, nombreuses grandes entreprises
+- Également utile pour les alternances et apprentissages
+
+JobTeaser (jobteaser.com) :
+- Partenaire de nombreuses écoles et universités françaises
+- Votre établissement a peut-être son propre portail JobTeaser
+- Offres adaptées aux profils étudiants
+
+APEC (apec.fr) :
+- Pour les stages de fin d'études ou avec bac+4/5
+- Nombreuses offres cadres et stages de haut niveau
+
+Cadremploi (cadremploi.fr) :
+- Offres de stages et premiers emplois pour profils qualifiés
+
+3.2 Plateformes tech et startups
+
+Welcome to the Jungle (welcometothejungle.com) :
+- Spécialisée dans les entreprises tech et startups
+- Fiches entreprises très détaillées (ambiance, avantages, valeurs)
+- Idéal pour choisir une entreprise dont la culture vous correspond
+
+Station F Jobs :
+- Offres des startups du plus grand campus startup au monde
+- Profils tech recherchés : dev, data, UX, product manager
+
+Remixjobs / Digitalent :
+- Offres tech et digital (développement, design, marketing digital)
+
+Malt (malt.fr) :
+- Plutôt pour du freelance, mais permet de comprendre les compétences recherchées
+
+3.3 Réseaux sociaux alternatifs
+
+Twitter / X :
+- Suivez les hashtags #stage, #hiring, #recrutement, #internship
+- De nombreux recruteurs publient des offres directement sur Twitter
+- Mentionnez que vous cherchez un stage dans votre bio
+
+Facebook :
+- Groupes Facebook de recherche d'emploi par région ou domaine
+- Pages d'entreprises qui publient parfois des offres
+
+Discord / Slack :
+- Des communautés tech (développeurs, data scientists) partagent des offres dans leurs canaux
+- Cherchez des serveurs Discord dans votre domaine
+
+4. STRATÉGIE MULTI-PLATEFORME : COMMENT S'ORGANISER
+
+Ne pas disperser ses efforts :
+- Concentrez-vous sur 2 à 3 plateformes principales adaptées à votre profil
+- Mettez à jour votre profil sur chaque plateforme (photo, CV, compétences)
+
+Tenir un tableau de suivi :
+Créez un tableau (Excel, Notion ou Google Sheets) avec les colonnes suivantes :
+- Nom de l'entreprise
+- Poste visé
+- Plateforme utilisée
+- Date de candidature
+- Statut (envoyé, relancé, entretien, refus, accepté)
+- Contact RH / maître de stage
+- Notes
+
+Relancer les candidatures :
+- Attendez 1 à 2 semaines après votre candidature
+- Envoyez un email de relance poli et bref : "Je me permets de vous relancer concernant ma candidature pour le stage [intitulé] envoyée le [date]. Je reste vivement intéressé par votre entreprise..."
+
+5. LA CANDIDATURE SPONTANÉE : UNE STRATÉGIE COMPLÉMENTAIRE
+
+La candidature spontanée consiste à contacter une entreprise qui n'a pas publié d'offre. C'est une démarche proactive très appréciée des recruteurs.
+
+Comment procéder :
+- Identifiez une liste d'entreprises cibles (20 à 30 minimum)
+- Trouvez le contact du responsable RH ou du directeur technique sur LinkedIn
+- Envoyez un email avec objet clair : "Candidature spontanée – Stage [domaine] – [Prénom Nom]"
+- Joignez votre CV et une courte lettre de motivation personnalisée
+- Relancez après 10-15 jours sans réponse
+
+Avantages de la candidature spontanée :
+- Moins de concurrence (pas d'offre ouverte)
+- Montre votre initiative et votre motivation
+- Peut déboucher sur un stage créé spécialement pour vous
+
+6. MOTS-CLÉS UTILES POUR VOTRE RECHERCHE
+
+Pour améliorer vos résultats de recherche, combinez ces termes :
+
+Types de stages : "stage de fin d'études", "stage obligatoire", "stage conventionné", "internship"
+Durée : "stage 3 mois", "stage 6 mois", "stage de longue durée"
+Lieu : votre ville, "Île-de-France", "Lyon", "Bordeaux", "à distance", "remote", "télétravail"
+Domaines tech : "développement web", "data science", "intelligence artificielle", "DevOps", "cybersécurité", "UX design"
+
+CONCLUSION
+La recherche de stage est un exercice qui demande méthode, persévérance et créativité. En combinant plusieurs plateformes, en optimisant vos profils, et en adoptant une approche proactive incluant la candidature spontanée et le réseautage LinkedIn, vous maximisez considérablement vos chances de trouver le stage qui correspond à vos ambitions.

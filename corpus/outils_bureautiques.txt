@@ -1,0 +1,140 @@
+LES OUTILS BUREAUTIQUES ESSENTIELS EN STAGE
+=============================================
+
+La maîtrise des outils bureautiques est une compétence de base attendue dans quasiment tous les stages, qu'ils soient techniques ou non. Voici un guide complet des outils les plus utilisés.
+
+MICROSOFT EXCEL
+---------------
+Excel est l'outil bureautique le plus demandé en entreprise après Word. Maîtriser Excel est un avantage concurrentiel réel.
+
+Niveau débutant (à maîtriser absolument) :
+- Saisie de données et mise en forme
+- Formules de base : SOMME, MOYENNE, MAX, MIN, NB
+- Tri et filtres simples
+- Création de graphiques simples (barres, camembert, courbes)
+- Mise en forme conditionnelle basique
+
+Niveau intermédiaire (très valorisé) :
+- Fonctions logiques : SI, ET, OU, SIERREUR
+- Fonctions de recherche : RECHERCHEV, RECHERCHEH, INDEX/EQUIV, XLOOKUP
+- Tableaux croisés dynamiques (TCD) — très importants !
+- Graphiques croisés dynamiques
+- Mise en forme conditionnelle avancée
+- Validation des données
+
+Niveau avancé (expert) :
+- Fonctions avancées : DECALER, INDIRECT, AGREGAT
+- Power Query (transformation de données)
+- Power Pivot (modélisation de données)
+- Macros VBA basiques pour l'automatisation
+- Connexion à des sources de données externes
+
+MICROSOFT WORD
+--------------
+Word est utilisé pour créer des documents professionnels (rapports, courriers, notes).
+
+Compétences importantes :
+- Styles de titres et corps de texte (pour une mise en forme cohérente)
+- Table des matières automatique
+- En-têtes, pieds de page, numérotation
+- Insertions d'images, tableaux, formes
+- Gestion des révisions et commentaires (travail collaboratif)
+- Publipostage (mailing personnalisé)
+- Export en PDF
+
+MICROSOFT POWERPOINT
+--------------------
+PowerPoint sert à créer des présentations professionnelles.
+
+Compétences importantes :
+- Utilisation des modèles et thèmes cohérents
+- Hiérarchie de l'information (titres, sous-titres, bullet points)
+- Insertion d'images, graphiques, SmartArt
+- Animations et transitions (utiliser avec modération !)
+- Mode présentateur (notes visibles uniquement pour vous)
+- Export PDF ou vidéo
+
+Conseils de présentation :
+- Règle 10/20/30 de Guy Kawasaki : 10 slides, 20 minutes, police 30 pts minimum
+- Moins de texte, plus de visuels
+- Une idée par slide
+- Cohérence graphique (même palette de couleurs et polices)
+
+GOOGLE WORKSPACE
+-----------------
+Très utilisé dans les startups et PME modernes.
+
+Google Sheets :
+- Équivalent Excel avec collaboration en temps réel
+- Formules similaires à Excel
+- Fonctions Google spécifiques : IMPORTRANGE, QUERY, GOOGLEFINANCE
+- Add-ons pour l'automatisation
+
+Google Docs :
+- Rédaction collaborative
+- Commentaires et suggestions
+- Historique des versions
+
+Google Slides :
+- Présentations collaboratives
+- Intégration avec les autres outils Google
+
+Google Drive :
+- Stockage et partage de fichiers
+- Organisation par dossiers et sous-dossiers
+- Partage avec niveaux d'accès (lecture, commentaire, modification)
+
+OUTLOOK / GMAIL PROFESSIONNEL
+-------------------------------
+La gestion des emails est une compétence professionnelle souvent sous-estimée.
+
+Bonnes pratiques :
+- Organiser sa boîte mail avec des dossiers et filtres
+- Répondre dans les 24h en jours ouvrés
+- Utiliser des signatures professionnelles
+- Maîtriser le CC et CCi (copie conforme invisible)
+- Gérer les calendriers et réunions (invitations, disponibilités)
+- Règles et filtres automatiques pour trier les emails
+
+OUTILS DE COLLABORATION
+-------------------------
+De plus en plus utilisés en entreprise :
+
+Microsoft Teams :
+- Messagerie instantanée et canaux d'équipe
+- Réunions vidéo intégrées
+- Partage de fichiers
+- Intégration avec Office 365
+
+Slack :
+- Très populaire dans les startups et entreprises tech
+- Canaux par projet ou équipe
+- Intégrations avec de nombreux outils (Jira, GitHub, Google Drive)
+
+Notion :
+- Espace de travail tout-en-un (notes, tâches, documentation, bases de données)
+- De plus en plus utilisé comme wiki d'équipe
+
+OUTILS DE GESTION DE PROJET
+-----------------------------
+Trello :
+- Tableaux Kanban intuitifs
+- Idéal pour la gestion de tâches personnelles et d'équipe
+- Gratuit pour les fonctionnalités de base
+
+Asana / Monday.com :
+- Gestion de projets plus avancée
+- Suivi des deadlines, assignation des tâches
+
+Jira :
+- Standard dans les équipes de développement logiciel
+- Gestion des sprints, backlogs, tickets
+- Courbe d'apprentissage plus élevée
+
+CONSEILS POUR AMÉLIORER SES COMPÉTENCES BUREAUTIQUES
+------------------------------------------------------
+- Pratiquer régulièrement sur de vrais jeux de données
+- Chercher à automatiser les tâches répétitives (macros, formules)
+- Suivre des tutoriels YouTube pour les fonctionnalités avancées
+- Passer des certifications Microsoft Office Specialist si possible
+- S'intéresser à Power BI pour la visualisation de données avancée

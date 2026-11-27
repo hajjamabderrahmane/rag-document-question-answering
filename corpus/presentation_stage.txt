@@ -1,0 +1,123 @@
+LA SOUTENANCE DE STAGE : GUIDE COMPLET
+========================================
+
+La soutenance est la présentation orale de votre rapport de stage devant un jury. C'est l'évaluation finale de votre expérience académique et professionnelle.
+
+QU'EST-CE QUE LA SOUTENANCE ?
+-------------------------------
+La soutenance (ou oral de PFE) est une présentation formelle où l'étudiant :
+- Présente son travail réalisé en stage
+- Explique sa démarche et ses choix
+- Répond aux questions du jury
+- Défend ses résultats et conclusions
+
+COMPOSITION DU JURY
+--------------------
+Le jury est généralement composé de :
+- L'encadrant académique (professeur de l'établissement)
+- Un ou deux autres professeurs ou examinateurs
+- Parfois le maître de stage de l'entreprise
+- Parfois un professionnel externe invité
+
+DURÉE TYPIQUE
+-------------
+- Soutenance courte (BTS, DUT, Licence) : 20 à 30 min présentation + 15 min questions
+- Soutenance longue (Master, Ingénieurs) : 30 à 45 min présentation + 20 à 30 min questions
+
+STRUCTURE DE LA PRÉSENTATION POWERPOINT
+-----------------------------------------
+La présentation doit être concise et visuelle. Règle générale : 1 à 2 minutes par slide.
+
+Slide 1 : Page de titre (nom, formation, entreprise, période)
+Slide 2 : Plan / Sommaire
+Slide 3-4 : Présentation de l'entreprise (logo, activité, chiffres clés)
+Slide 5-6 : Contexte et problématique du projet
+Slide 7-8 : Méthodologie et outils utilisés
+Slide 9-12 : Réalisation et résultats (avec captures, schémas, démos)
+Slide 13 : Difficultés rencontrées et solutions apportées
+Slide 14 : Bilan et compétences acquises
+Slide 15 : Conclusion et perspectives
+Slide 16 : Questions / Merci pour votre attention
+
+CONSEILS POUR LA PRÉSENTATION POWERPOINT
+------------------------------------------
+Design :
+- Utiliser un modèle professionnel et cohérent
+- Maximum 5-6 lignes par slide
+- Privilégier les images, schémas, graphiques au texte
+- Police lisible, taille 18 minimum pour le contenu
+- Éviter les animations trop flashy
+
+Contenu :
+- Ne pas lire les slides — parler à partir de vos notes
+- Utiliser des numéros de page
+- Inclure le logo de l'entreprise et de l'école si possible
+
+DÉROULEMENT DE LA SOUTENANCE
+------------------------------
+
+1. ACCUEIL (2 min)
+   - Se présenter brièvement
+   - Remercier le jury de sa présence
+   - Annoncer le plan et la durée prévue
+
+2. PRÉSENTATION (20-45 min selon niveau)
+   - Suivre le plan annoncé
+   - Parler clairement, avec un débit régulier
+   - Maintenir un contact visuel avec le jury
+   - Gérer son temps (surveiller discrètement l'horloge)
+
+3. QUESTIONS DU JURY (15-30 min)
+   - Écouter attentivement chaque question avant de répondre
+   - Prendre une courte pause pour réfléchir si nécessaire
+   - Répondre honnêtement — dire "je ne sais pas, mais je pense que..." vaut mieux que d'inventer
+   - Ne pas s'énerver si la question est difficile
+
+4. DÉLIBÉRATION
+   - Le jury se retire pour délibérer
+   - Ne pas partir — attendre le résultat
+
+TYPES DE QUESTIONS POSÉES PAR LE JURY
+---------------------------------------
+Questions techniques :
+- "Pourquoi avez-vous choisi cette technologie plutôt qu'une autre ?"
+- "Comment avez-vous géré [problème spécifique] ?"
+- "Quelles sont les limites de votre solution ?"
+
+Questions méthodologiques :
+- "Comment avez-vous planifié votre projet ?"
+- "Avez-vous utilisé une méthode Agile ou en V ?"
+
+Questions de recul :
+- "Que feriez-vous différemment si c'était à refaire ?"
+- "Quels sont les axes d'amélioration de votre solution ?"
+
+Questions personnelles :
+- "Qu'est-ce que ce stage vous a apporté ?"
+- "Comment ce stage s'inscrit-il dans votre projet professionnel ?"
+
+COMMENT SE PRÉPARER
+---------------------
+- Répéter la présentation à voix haute 3 à 5 fois minimum
+- Chronométrer sa présentation (ni trop court, ni trop long)
+- S'entraîner devant des proches et leur demander des questions
+- Préparer des réponses aux questions les plus probables
+- Connaître parfaitement les parties techniques de son rapport
+- Préparer une démonstration live si pertinent (avec un plan B si bug)
+
+LE JOUR DE LA SOUTENANCE
+-------------------------
+- Arriver 20 minutes en avance pour tester l'équipement
+- Apporter son ordinateur ET une clé USB (et un câble HDMI de secours)
+- S'habiller de manière professionnelle
+- Rester calme — le jury veut vous voir réussir, pas vous piéger
+- Gestion du trac : respirer lentement, parler à un débit modéré
+
+CRITÈRES D'ÉVALUATION
+-----------------------
+- Qualité du rapport écrit (contenu, structure, langue)
+- Maîtrise du sujet technique
+- Clarté et qualité de la présentation orale
+- Pertinence des réponses aux questions
+- Présentation personnelle (tenue, attitude, expression)
+- Travail réel effectué en stage (attesté par le maître de stage)

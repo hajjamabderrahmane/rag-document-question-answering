@@ -1,0 +1,156 @@
+TITRE : Trouver et réussir un stage à distance (remote)
+
+INTRODUCTION
+Le stage à distance, ou stage en télétravail, est devenu une réalité courante depuis 2020. De nombreuses entreprises, notamment les startups, les entreprises tech et les sociétés internationales, proposent désormais des stages entièrement ou partiellement en remote. Ce format offre des avantages importants (flexibilité, accès à des entreprises loin de chez vous) mais requiert une organisation rigoureuse et une communication proactive.
+
+1. AVANTAGES ET INCONVÉNIENTS DU STAGE À DISTANCE
+
+Avantages :
+- Accès à des entreprises dans d'autres villes ou pays sans déménager
+- Économies sur le transport et parfois le logement
+- Flexibilité dans l'organisation de ses horaires
+- Apprentissage des outils de travail collaboratif utilisés dans les entreprises modernes
+- Expérience valorisable sur le CV (autonomie, gestion du temps, communication écrite)
+
+Inconvénients :
+- Moins d'interactions informelles avec l'équipe (réseautage plus difficile)
+- Risque d'isolement et de sentiment de déconnexion
+- Suivi du travail moins naturel (nécessite des points réguliers)
+- Besoin d'un équipement informatique fiable chez soi
+- Moins de visibilité spontanée auprès du maître de stage
+
+2. OÙ TROUVER DES OFFRES DE STAGE À DISTANCE
+
+Plateformes généralistes avec filtre "remote" :
+- LinkedIn : utilisez le filtre "À distance" ou "Remote" dans la recherche d'offres
+- Indeed : filtrez par "Télétravail" dans les options de lieu
+- Welcome to the Jungle : propose de nombreuses offres remote dans la tech
+- RemoteFR (remotefr.com) : plateforme dédiée aux emplois et stages remote en français
+- We Work Remotely (weworkremotely.com) : plateforme internationale, offres en anglais
+- Remote.co : spécialisée dans les postes entièrement à distance
+- Himalayas.app : nombreuses offres tech en remote
+
+Startups et entreprises tech favorables au remote :
+- Consultez les pages "Careers" ou "Jobs" des startups que vous admirez
+- Les entreprises distribuées (Automattic, GitLab, Basecamp) sont connues pour le remote
+- Les agences web et les éditeurs de logiciels proposent souvent du remote
+
+Réseaux spécialisés :
+- GitHub Jobs (jobs.github.com) pour les profils développeurs
+- AngelList (angel.co) pour les startups
+- Toptal, Malt : pour des missions en freelance (moins adapté au stage conventionnel)
+
+3. ADAPTER SA CANDIDATURE POUR UN POSTE REMOTE
+
+Dans votre CV :
+- Mentionnez explicitement votre expérience avec les outils de travail à distance
+- Listez les outils collaboratifs que vous maîtrisez : Slack, Teams, Notion, Trello, Jira, Zoom, GitHub...
+- Indiquez votre disponibilité et votre fuseau horaire si vous postulez à l'international
+
+Dans votre lettre de motivation :
+- Expliquez pourquoi vous souhaitez un stage remote (soyez honnête mais positif)
+- Rassurez le recruteur sur votre autonomie et votre discipline
+- Exemple : "Habitué à travailler de manière autonome sur mes projets personnels, je suis à l'aise avec les environnements de travail distribués et la communication asynchrone."
+
+Lors de l'entretien (souvent en visioconférence) :
+- Soignez votre environnement : fond neutre, bonne lumière, connexion stable
+- Montrez que vous connaissez les bonnes pratiques du remote (communication proactive, documentation)
+- Posez des questions sur le fonctionnement de l'équipe à distance
+
+4. S'ORGANISER POUR TRAVAILLER EFFICACEMENT EN REMOTE
+
+L'espace de travail :
+- Dédiez un espace fixe à votre travail (idéalement une pièce séparée ou un bureau)
+- Investissez dans un bon casque avec microphone pour les réunions
+- Assurez-vous d'avoir une connexion internet stable (filaire si possible)
+- Éclairage correct pour les vidéoconférences
+
+La gestion du temps :
+- Définissez des horaires de travail fixes et respectez-les
+- Utilisez des outils de gestion du temps (Pomodoro, Google Calendar, Toggl)
+- Planifiez votre journée le matin et faites un bilan le soir
+- Prenez de vraies pauses (levez-vous, faites une pause déjeuner)
+
+La communication à distance :
+- Soyez encore plus proactif qu'en présentiel : informez régulièrement votre maître de stage
+- Préférez l'écrit pour les questions non urgentes, la visio pour les points complexes
+- Répondez rapidement aux messages (même si c'est juste pour accuser réception)
+- Documentez votre travail dans un journal de bord ou un outil partagé (Notion, Confluence)
+
+5. OUTILS ESSENTIELS POUR UN STAGE EN REMOTE
+
+Communication :
+- Slack ou Microsoft Teams : messagerie d'équipe
+- Zoom, Google Meet, Teams : visioconférence
+- Discord : utilisé par certaines équipes tech et startups
+
+Gestion de projet :
+- Notion : documentation, notes, bases de connaissances
+- Trello ou Asana : tableaux Kanban pour suivre les tâches
+- Jira : gestion de projet agile (plus professionnel, souvent utilisé en entreprise)
+- Linear : moderne, populaire dans les startups tech
+
+Développement collaboratif :
+- GitHub ou GitLab : versioning et collaboration sur le code
+- Figma : collaboration sur les maquettes UI/UX
+- VS Code avec Live Share : pair programming à distance
+- Postman : test et documentation d'API
+
+Productivité personnelle :
+- Toggl Track : suivi du temps passé sur les tâches
+- Forest ou Focus To-Do : concentration (technique Pomodoro)
+- Google Drive ou Notion : prise de notes et stockage de documents
+
+6. MAINTENIR LE LIEN AVEC L'ÉQUIPE EN REMOTE
+
+Le risque principal du remote est l'isolement. Pour l'éviter :
+- Participez activement aux réunions d'équipe (allumez votre caméra)
+- N'hésitez pas à demander un point individuel hebdomadaire avec votre maître de stage
+- Engagez-vous dans les conversations informelles (canal "général" sur Slack, café virtuel)
+- Proposez de présenter vos avancées régulièrement à l'équipe
+- Signalez rapidement si vous êtes bloqué sur un problème (ne restez pas seul face à un obstacle)
+
+7. ASPECTS JURIDIQUES ET PRATIQUES DU STAGE REMOTE
+
+Convention de stage :
+- La convention de stage reste obligatoire même pour un stage remote
+- Elle doit mentionner le lieu de travail (peut être votre domicile)
+- Votre établissement d'enseignement doit valider la convention
+
+Gratification :
+- Un stage de plus de 2 mois consécutifs doit être rémunéré (gratification minimale légale)
+- La gratification est la même en présentiel ou en remote
+- Certaines entreprises accordent une indemnité internet ou équipement : demandez-le
+
+Assurance :
+- Vérifiez que vous êtes couvert par votre assurance en cas d'accident de travail à domicile
+- Renseignez-vous auprès de votre établissement sur les démarches à effectuer
+
+Équipement :
+- L'entreprise peut vous prêter du matériel (ordinateur, écran) pour la durée du stage
+- N'hésitez pas à poser la question lors de la négociation
+- Si vous utilisez votre propre matériel, assurez-vous qu'il est suffisant
+
+8. ÉVALUATION ET RAPPORT DE STAGE EN CONTEXTE REMOTE
+
+Prendre des notes détaillées :
+- Documentez quotidiennement vos activités, apprentissages et difficultés
+- Conservez des captures d'écran, des extraits de code, des liens vers vos contributions
+
+Rapport de stage :
+- Un stage remote offre souvent accès à des technologies et méthodes modernes : valorisez-les
+- Décrivez l'organisation remote de l'entreprise comme une partie de votre apprentissage
+- Mentionnez les outils collaboratifs utilisés et ce que cela vous a appris
+
+9. CHECKLIST AVANT DE DÉMARRER UN STAGE REMOTE
+
+[ ] Convention de stage signée par les trois parties (stagiaire, entreprise, établissement)
+[ ] Espace de travail dédié et bien équipé chez vous
+[ ] Connexion internet stable et fiable
+[ ] Accès aux outils de l'entreprise (Slack, email pro, GitHub, etc.)
+[ ] Premier point planifié avec votre maître de stage le premier jour
+[ ] Clarification des horaires, disponibilités et moyens de communication
+[ ] Accès aux ressources nécessaires (documentation interne, code source, accès serveur)
+
+CONCLUSION
+Le stage en remote est une excellente opportunité d'acquérir de l'expérience tout en développant des compétences très recherchées : autonomie, communication écrite, maîtrise des outils collaboratifs. Avec une bonne organisation et une communication proactive, vous pouvez réaliser un stage à distance aussi enrichissant qu'en présentiel.

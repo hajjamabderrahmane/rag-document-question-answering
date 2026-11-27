@@ -1,0 +1,94 @@
+LE STAGE DE FIN D'ÉTUDES (PFE)
+================================
+
+DÉFINITION
+----------
+Le Projet de Fin d'Études (PFE), aussi appelé stage de fin d'études ou mémoire de fin de cycle, est le stage le plus important du cursus académique. Il représente l'aboutissement de la formation et constitue souvent le pont entre les études et la vie professionnelle.
+
+CARACTÉRISTIQUES PRINCIPALES
+------------------------------
+- Durée : 4 à 6 mois (parfois jusqu'à 12 mois en alternance)
+- Niveau : Bac+3, Bac+4, Bac+5, Ingénieurs, Masters
+- Obligatoire pour valider le diplôme
+- Se conclut par un rapport détaillé et une soutenance orale
+
+OBJECTIFS DU PFE
+-----------------
+1. Mettre en pratique l'intégralité des compétences acquises durant la formation
+2. Contribuer réellement à un projet ou problématique d'entreprise
+3. Développer une autonomie et une capacité de gestion de projet
+4. Produire un travail académique (rapport) de haut niveau
+5. Défendre ses travaux devant un jury mixte (académique et professionnel)
+6. Préparer son entrée dans la vie active
+
+TYPES DE PROJETS EN PFE
+------------------------
+Les projets confiés durant un PFE varient selon le domaine :
+- Développement d'une application ou d'un système informatique
+- Analyse de données et création de modèles prédictifs
+- Étude de marché et recommandations stratégiques
+- Optimisation d'un processus industriel
+- Recherche et développement (R&D)
+- Mise en place d'un système de management
+
+STRUCTURE DU RAPPORT DE PFE
+-----------------------------
+Le rapport de PFE est un document académique rigoureux comprenant :
+1. Page de garde (titre, établissement, entreprise, année)
+2. Remerciements
+3. Résumé (français et anglais)
+4. Table des matières
+5. Liste des figures et tableaux
+6. Introduction générale
+7. Chapitre 1 : Présentation de l'organisme d'accueil
+8. Chapitre 2 : Contexte et problématique du projet
+9. Chapitre 3 : Étude théorique / état de l'art
+10. Chapitre 4 : Conception et réalisation
+11. Chapitre 5 : Tests, résultats et analyse
+12. Conclusion générale et perspectives
+13. Bibliographie / Webographie
+14. Annexes
+
+LONGUEUR RECOMMANDÉE : 40 à 100 pages selon le niveau et l'établissement.
+
+LA SOUTENANCE DU PFE
+---------------------
+La soutenance est la présentation orale du travail réalisé :
+- Durée : 20 à 45 minutes de présentation + 15 à 30 minutes de questions
+- Jury composé de : directeur de mémoire, professeur encadrant, représentant de l'entreprise
+- Critères d'évaluation : qualité du rapport, maîtrise du sujet, clarté de la présentation, réponses aux questions, pertinence du travail réalisé
+
+GRATIFICATION ET CONDITIONS
+-----------------------------
+- La gratification est obligatoire pour tout stage dépassant 2 mois
+- Le montant est calculé sur la base du nombre d'heures de présence
+- Des avantages supplémentaires peuvent être offerts : ticket repas, transport, logement
+- Le stagiaire conserve sa couverture sociale étudiante
+
+CONSEILS POUR RÉUSSIR SON PFE
+-------------------------------
+Avant le stage :
+- Choisir un sujet en lien avec son projet professionnel
+- Rencontrer son encadrant académique avant le début
+- Se renseigner sur l'entreprise et ses projets en cours
+
+Pendant le stage :
+- Définir clairement les objectifs avec le maître de stage dès le premier jour
+- Tenir un journal de bord quotidien
+- Commencer la rédaction du rapport dès les premières semaines
+- Organiser des points d'avancement réguliers avec les deux encadrants
+- Documenter le code, les analyses, les décisions prises
+
+Avant la soutenance :
+- Préparer la présentation PowerPoint avec soin
+- Répéter à voix haute plusieurs fois
+- Anticiper les questions potentielles du jury
+- Soigner sa tenue vestimentaire
+
+DÉBOUCHÉS APRÈS LE PFE
+------------------------
+Un PFE réussi peut conduire à :
+- Une proposition d'embauche directe par l'entreprise d'accueil
+- Une recommandation professionnelle précieuse
+- Un réseau de contacts dans le secteur
+- Une transition naturelle vers la vie professionnelle

@@ -1,0 +1,132 @@
+TITRE : Créer et optimiser son portfolio GitHub pour décrocher un stage
+
+INTRODUCTION
+GitHub est aujourd'hui la vitrine incontournable de tout développeur ou étudiant en informatique. Un profil GitHub bien construit permet de prouver vos compétences techniques, de montrer votre activité de développement et de convaincre les recruteurs de votre sérieux. Ce document vous guide pas à pas pour créer un portfolio GitHub efficace dans le cadre de votre recherche de stage.
+
+1. POURQUOI GITHUB EST IMPORTANT POUR UN STAGE
+
+Les recruteurs techniques consultent systématiquement le profil GitHub des candidats en informatique. Un bon profil GitHub permet de :
+- Démontrer des compétences concrètes au-delà du CV
+- Montrer votre capacité à produire du code propre et documenté
+- Prouver que vous travaillez régulièrement sur des projets
+- Mettre en valeur votre maîtrise des outils de versioning (Git)
+- Vous démarquer des autres candidats sans expérience professionnelle
+
+2. CRÉER UN PROFIL README ATTRACTIF
+
+Le fichier README de votre profil est la première chose que voit un visiteur. Pour le créer :
+- Créez un dépôt public portant exactement votre nom d'utilisateur GitHub
+- Ajoutez un fichier README.md à la racine de ce dépôt
+- Ce fichier s'affichera automatiquement sur votre page de profil
+
+Contenu recommandé pour votre README de profil :
+- Une courte présentation (2-3 lignes) : qui vous êtes, votre formation, votre domaine
+- Vos compétences techniques (langages, frameworks, outils)
+- Vos projets phares avec un lien vers chaque dépôt
+- Vos statistiques GitHub (vous pouvez utiliser github-readme-stats)
+- Vos coordonnées ou lien LinkedIn
+- Une photo ou un avatar professionnel
+
+Exemple de structure :
+"Bonjour, je suis [Prénom Nom], étudiant en 3ème année de licence informatique à [Université]. Je cherche un stage en développement web / data / IA pour [période]. Passionné par [domaine], j'ai réalisé plusieurs projets en [technologies]."
+
+3. ORGANISER SES DÉPÔTS DE MANIÈRE PROFESSIONNELLE
+
+Chaque dépôt de projet doit obligatoirement contenir :
+
+a) Un fichier README.md complet :
+- Titre et description claire du projet
+- Technologies utilisées (langages, frameworks, base de données)
+- Instructions d'installation et de lancement
+- Captures d'écran ou démo (lien vers un site déployé si possible)
+- Statut du projet (en cours, terminé, en pause)
+- Auteur et contexte (projet scolaire, personnel, associatif)
+
+b) Un code bien organisé :
+- Arborescence logique des dossiers
+- Noms de fichiers et variables explicites
+- Commentaires dans le code pour les parties complexes
+- Pas de fichiers inutiles (node_modules, __pycache__, .env avec mots de passe)
+
+c) Un fichier .gitignore adapté :
+- Exclure les fichiers de configuration sensibles
+- Exclure les dépendances installables (node_modules, venv)
+- Utiliser gitignore.io pour générer le fichier approprié
+
+4. TYPES DE PROJETS À METTRE EN AVANT
+
+Pour un portfolio de stage, privilégiez des projets qui :
+
+Projets recommandés selon le domaine :
+- Développement web : site vitrine, application CRUD, API REST, clone d'un site connu
+- Data Science : analyse de données avec Pandas, visualisation avec Matplotlib, modèle de machine learning
+- Développement mobile : application Android ou iOS simple avec fonctionnalité réelle
+- Cybersécurité : scripts d'audit, CTF writeups, outil d'analyse réseau
+- DevOps : pipeline CI/CD, configuration Docker, déploiement automatisé
+
+Critères de qualité d'un bon projet de portfolio :
+- Le projet résout un vrai problème ou répond à un besoin concret
+- Le code est lisible et bien structuré
+- Le projet est fonctionnel (pas juste un squelette)
+- Le projet montre que vous avez appris quelque chose de nouveau
+
+5. AVOIR UNE ACTIVITÉ RÉGULIÈRE SUR GITHUB
+
+Le graphique de contributions (les petits carrés verts) est visible sur votre profil. Un profil actif inspire confiance. Pour maintenir une activité régulière :
+- Faites des commits fréquents, même petits (corrections, améliorations)
+- Participez à des projets open source en soumettant des pull requests
+- Créez des issues sur des projets que vous utilisez
+- Mettez à jour régulièrement vos projets existants
+- Évitez les longues périodes d'inactivité avant de postuler
+
+6. UTILISER GIT CORRECTEMENT
+
+La qualité de vos commits témoigne de vos bonnes pratiques :
+
+Messages de commit : Rédigez des messages clairs et en français ou en anglais selon votre projet.
+- Bon exemple : "Ajout de la fonctionnalité de connexion avec JWT"
+- Mauvais exemple : "fix" ou "update" ou "aaa"
+
+Branches : Utilisez des branches pour développer de nouvelles fonctionnalités (feature/nom-fonctionnalité) et fusionnez via des pull requests.
+
+Conventions : Adoptez une convention de nommage cohérente (Conventional Commits par exemple).
+
+7. METTRE EN AVANT SON PORTFOLIO LORS DE SA CANDIDATURE
+
+Dans votre CV : Ajoutez le lien vers votre profil GitHub (github.com/votre-pseudo) dans vos coordonnées ou dans la section compétences.
+
+Dans votre lettre de motivation : Mentionnez un ou deux projets GitHub pertinents pour le poste visé. Par exemple : "J'ai développé une application de gestion de tâches en React/Node.js, disponible sur mon GitHub, qui m'a permis de maîtriser les API REST."
+
+En entretien : Soyez prêt à expliquer et défendre chaque projet. Le recruteur peut vous demander de présenter votre code, d'expliquer vos choix techniques ou de montrer comment vous avez résolu un problème.
+
+8. ERREURS COURANTES À ÉVITER
+
+- Laisser des dépôts vides ou avec un seul commit
+- Uploader des fichiers contenant des mots de passe ou clés API
+- Avoir un profil sans photo ni description
+- Nommer ses dépôts "projet-final", "test123", "tp-algo"
+- Ne jamais répondre aux commentaires ou issues
+- Copier du code sans comprendre ou sans mentionner la source
+- Mettre tous ses TP de cours sans les améliorer ni les documenter
+
+9. OUTILS UTILES POUR AMÉLIORER SON PROFIL GITHUB
+
+- github-readme-stats : Affiche vos statistiques de contribution sur votre README
+- shields.io : Génère des badges pour afficher vos technologies (ex: badge "Python 3.9")
+- gitignore.io : Génère des fichiers .gitignore adaptés à votre stack
+- GitHub Pages : Permet de déployer gratuitement un site web statique depuis un dépôt
+- GitHub Actions : Automatise des tests et déploiements (montre que vous connaissez le CI/CD)
+
+10. CHECKLIST AVANT DE POSTULER
+
+Avant d'envoyer votre candidature, vérifiez que :
+[ ] Votre profil a une photo professionnelle et une bio
+[ ] Votre README de profil est complet et attrayant
+[ ] Vos 3 à 5 meilleurs projets ont un README détaillé
+[ ] Tous vos dépôts importants ont un fichier .gitignore
+[ ] Aucun mot de passe ou clé API n'est exposé dans vos dépôts
+[ ] Votre graphique de contribution montre une activité récente
+[ ] Le lien GitHub est présent sur votre CV et LinkedIn
+
+CONCLUSION
+Votre portfolio GitHub est un investissement à long terme dans votre carrière. Commencez à le construire dès maintenant, améliorez-le progressivement et veillez à ce qu'il reflète votre niveau réel de compétences. Un recruteur qui consulte votre profil doit pouvoir comprendre en moins de 2 minutes qui vous êtes et ce que vous savez faire.

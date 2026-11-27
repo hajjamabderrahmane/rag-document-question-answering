@@ -1,0 +1,116 @@
+LES COMPÉTENCES TECHNIQUES (HARD SKILLS) POUR LE STAGE
+=========================================================
+
+Les hard skills sont des compétences techniques mesurables et spécifiques à un domaine. Elles sont acquises par la formation, la pratique et les certifications. Voici un panorama des compétences les plus recherchées selon les secteurs.
+
+COMPÉTENCES INFORMATIQUES TRANSVERSALES
+-----------------------------------------
+Ces compétences sont utiles dans presque tous les domaines :
+- Suite Microsoft Office : Word, Excel (tableaux croisés dynamiques, formules avancées), PowerPoint, Outlook
+- Google Workspace : Google Docs, Sheets, Slides, Drive
+- Utilisation d'outils de communication : Teams, Slack, Zoom
+- Navigation et recherche sur internet de manière efficace
+- Saisie rapide au clavier (dactylographie)
+
+DÉVELOPPEMENT LOGICIEL / INFORMATIQUE
+---------------------------------------
+Langages de programmation les plus demandés :
+- Python : polyvalent, data science, automatisation, web backend
+- JavaScript / TypeScript : développement web frontend et backend
+- Java : applications d'entreprise, Android
+- C / C++ : systèmes embarqués, logiciels de performance
+- PHP : développement web
+- SQL : manipulation de bases de données (toujours demandé !)
+- Bash / Shell scripting : automatisation Linux
+
+Frameworks et bibliothèques :
+- Web Frontend : React.js, Vue.js, Angular
+- Web Backend : Node.js, Django, Flask, Spring Boot, Laravel
+- Mobile : Flutter, React Native, Swift, Kotlin
+- Data/IA : TensorFlow, PyTorch, scikit-learn, Pandas, NumPy
+
+Outils de développement :
+- Versioning : Git (GitHub, GitLab, Bitbucket) — INDISPENSABLE
+- IDE : VS Code, IntelliJ IDEA, PyCharm
+- Conteneurisation : Docker, Docker Compose
+- CI/CD : GitHub Actions, Jenkins
+- Gestion de projet : Jira, Trello, Notion
+
+DATA SCIENCE ET INTELLIGENCE ARTIFICIELLE
+-------------------------------------------
+- Python + librairies data (Pandas, NumPy, Matplotlib, Seaborn)
+- Machine Learning : scikit-learn, XGBoost
+- Deep Learning : TensorFlow, PyTorch, Keras
+- Traitement du langage naturel (NLP)
+- Computer Vision
+- Visualisation de données : Tableau, Power BI, Plotly
+- Big Data : Spark, Hadoop (niveau avancé)
+- Bases de données : SQL + NoSQL (MongoDB, Cassandra)
+- Notebooks Jupyter / Google Colab
+
+RÉSEAUX ET SYSTÈMES
+---------------------
+- Systèmes d'exploitation : Linux (très important !), Windows Server
+- Protocoles réseaux : TCP/IP, DNS, DHCP, HTTP/HTTPS
+- Administration réseau : routeurs, switches, firewalls
+- Virtualisation : VMware, VirtualBox, Proxmox
+- Cloud : AWS, Azure, Google Cloud (notions de base très demandées)
+- Sécurité réseau : bases de la sécurisation des systèmes
+
+CYBERSÉCURITÉ
+--------------
+- Analyse de vulnérabilités (Nmap, Nessus, Metasploit)
+- Sécurité applicative (OWASP Top 10)
+- Cryptographie fondamentale
+- SIEM et surveillance (Splunk, ELK Stack)
+- Réponse aux incidents
+- Tests d'intrusion (ethical hacking)
+- Normes et réglementations (ISO 27001, RGPD)
+
+AUTRES DOMAINES TECHNIQUES
+----------------------------
+Design / UX-UI :
+- Figma, Adobe XD (prototypage)
+- Notions de UX Research
+- HTML/CSS (indispensable même pour les designers)
+
+Marketing Digital :
+- Google Analytics, Search Console
+- SEO / SEA basics
+- Réseaux sociaux professionnels
+- Email marketing (Mailchimp, HubSpot)
+
+Finance / Comptabilité :
+- Excel avancé (TCD, formules financières)
+- Logiciels comptables (Sage, ERP)
+- Notions de comptabilité générale
+
+COMMENT ÉVALUER ET PRÉSENTER SES COMPÉTENCES
+---------------------------------------------
+Niveaux recommandés pour le CV :
+- Notions / Débutant : connaissance de base, peu d'expérience pratique
+- Intermédiaire : utilisation régulière, autonomie sur les tâches courantes
+- Avancé : maîtrise approfondie, capable de former d'autres personnes
+- Expert : niveau professionnel, contributions à des projets complexes
+
+Conseil : Soyez honnête sur votre niveau. Surestimer ses compétences peut créer des situations difficiles en entretien technique ou en stage.
+
+CERTIFICATIONS VALORISÉES
+--------------------------
+- AWS Certified Cloud Practitioner
+- Google Professional Data Engineer
+- Microsoft Azure Fundamentals
+- Cisco CCNA (réseaux)
+- CompTIA Security+ (cybersécurité)
+- Google Analytics Individual Qualification
+- Meta Blueprint (marketing Facebook/Instagram)
+- Certifications Coursera, edX, LinkedIn Learning
+
+COMMENT DÉVELOPPER SES COMPÉTENCES TECHNIQUES
+----------------------------------------------
+- Projets personnels (GitHub public)
+- Contributions à des projets open source
+- Hackathons et compétitions (Kaggle, CTF)
+- MOOCs gratuits ou payants (Coursera, Udemy, OpenClassrooms)
+- Tutoriels YouTube et documentation officielle
+- Projets académiques documentés et publiés

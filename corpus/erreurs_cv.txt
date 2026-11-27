@@ -1,0 +1,96 @@
+LES ERREURS À ÉVITER SUR SON CV
+=================================
+
+Un recruteur consacre en moyenne 7 à 10 secondes à la première lecture d'un CV. Une seule erreur peut suffire à éliminer votre candidature. Voici les erreurs les plus fréquentes et comment les éviter.
+
+ERREURS DE FORME ET DE PRÉSENTATION
+-------------------------------------
+
+Erreur 1 : CV trop long
+Problème : Un CV de 2 pages ou plus pour un étudiant junior.
+Solution : 1 page maximum pour les profils avec moins de 5 ans d'expérience. Sélectionnez les informations les plus pertinentes.
+
+Erreur 2 : Mise en page illisible
+Problème : Trop de colonnes, tableaux complexes, marges inexistantes, texte entassé.
+Solution : Aérer la mise en page, utiliser des espacements réguliers et des sections bien définies.
+
+Erreur 3 : Mauvaise gestion des couleurs
+Problème : CV trop coloré, couleurs non professionnelles, difficile à lire.
+Solution : 1 à 2 couleurs maximum, sobre et professionnel. Le noir reste une valeur sûre.
+
+Erreur 4 : Police illisible ou non professionnelle
+Problème : Comic Sans, polices décoratives, taille trop petite (moins de 10 pts).
+Solution : Calibri, Garamond, Georgia, Lato — et jamais Arial ou Times New Roman (trop génériques).
+
+Erreur 5 : Format Word (.docx) au lieu de PDF
+Problème : La mise en page peut se déformer selon l'ordinateur du recruteur.
+Solution : Toujours envoyer en PDF, sauf si l'entreprise demande explicitement Word.
+
+ERREURS DE CONTENU
+-------------------
+
+Erreur 6 : Fautes d'orthographe ou de grammaire
+C'est L'erreur rédhibitoire numéro 1. Un CV avec des fautes est souvent immédiatement écarté.
+Solution : Relire 3 fois, utiliser un correcteur orthographique, faire relire par un proche.
+
+Erreur 7 : Adresse email non professionnelle
+Problème : destroyer94@hotmail.com ou ptitefée@gmail.com
+Solution : Créer une adresse au format prenom.nom@gmail.com ou prenom.nom@outlook.com
+
+Erreur 8 : Photo inappropriée
+Problème : Selfie de soirée, photo floue, tenue décontractée, fond coloré.
+Solution : Photo professionnelle ou neutre — ou ne pas en mettre du tout selon les pratiques locales.
+
+Erreur 9 : Informations incohérentes ou fausses
+Problème : Dates qui se chevauchent, compétences surestimées, diplôme exagéré.
+Solution : Vérifier l'exactitude de chaque information. Les recruteurs vérifient souvent les CV lors des entretiens.
+
+Erreur 10 : Description des expériences trop vague
+Problème : "J'ai participé à des projets web." — sans précision ni résultat.
+Solution : Utiliser des verbes d'action + contexte + résultats chiffrés si possible.
+"Développé un module de gestion de commandes en Python réduisant le temps de traitement de 30%."
+
+Erreur 11 : Liste de compétences sans niveau
+Problème : "Python, Java, C++, HTML, CSS, React, Angular, Django, Flask, TensorFlow..."
+Solution : Indiquer le niveau pour chaque compétence ou les regrouper par maîtrise.
+
+Erreur 12 : Objectifs génériques ou absents
+Problème : Pas d'intitulé de poste ou formulation vague "À la recherche d'une opportunité".
+Solution : Intitulé précis : "Étudiant Ingénieur Informatique | Recherche Stage PFE en IA – 6 mois"
+
+Erreur 13 : Centres d'intérêt sans valeur ajoutée
+Problème : "Voyages, musique, cinéma, sport" — tout le monde le met.
+Solution : Préciser et choisir des activités qui révèlent une qualité : "Participation à des hackathons locaux (2 top 3)", "Responsable communication de l'association étudiante IA"
+
+ERREURS STRATÉGIQUES
+---------------------
+
+Erreur 14 : CV identique pour toutes les candidatures
+Problème : Un CV générique qui ne répond pas aux besoins spécifiques du poste.
+Solution : Avoir un CV de base et l'adapter légèrement pour chaque offre (mots-clés, compétences mises en avant).
+
+Erreur 15 : Profil LinkedIn différent du CV
+Problème : Dates, expériences ou compétences incohérentes entre CV et LinkedIn.
+Solution : Synchroniser régulièrement les deux documents.
+
+Erreur 16 : Absence de lien vers des projets
+Pour les profils techniques : ne pas mentionner GitHub, portfolio ou projets accessibles en ligne.
+Solution : Ajouter un lien GitHub ou portfolio si vous avez du contenu pertinent à montrer.
+
+Erreur 17 : Sections dans le mauvais ordre
+Problème : Mettre "Centres d'intérêt" avant "Formations" ou "Expériences".
+Solution : Ordre recommandé pour un étudiant sans expérience :
+1. Formations → 2. Projets académiques → 3. Expériences → 4. Compétences → 5. Langues → 6. Centres d'intérêt
+
+CHECKLIST AVANT D'ENVOYER SON CV
+----------------------------------
+☐ 1 page maximum
+☐ Pas de fautes d'orthographe
+☐ Format PDF
+☐ Adresse email professionnelle
+☐ Coordonnées complètes et à jour
+☐ Photo professionnelle (si incluse)
+☐ Compétences avec niveaux indiqués
+☐ Expériences avec verbes d'action et résultats
+☐ CV adapté à l'offre ciblée
+☐ Relecture par un tiers

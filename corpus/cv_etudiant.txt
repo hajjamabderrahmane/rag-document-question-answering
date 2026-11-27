@@ -1,0 +1,83 @@
+LE CV ÉTUDIANT : GUIDE COMPLET
+================================
+
+Le Curriculum Vitae (CV) est le premier document qu'un recruteur examine. Pour un étudiant, il doit être concis, clair et mettre en valeur le potentiel plutôt que l'expérience.
+
+FORMAT ET PRÉSENTATION
+-----------------------
+- Longueur : 1 page (obligatoire pour les profils juniors et étudiants)
+- Format : PDF de préférence (conserve la mise en page)
+- Police : lisible et professionnelle (Calibri, Garamond, Georgia — éviter Comic Sans)
+- Taille de police : 10 à 12 pts pour le corps, 14 à 16 pts pour le nom
+- Marges : 1,5 à 2 cm
+- Photo : facultative selon les pays et secteurs (soignée et professionnelle si incluse)
+- Pas de couleurs trop vives — restez sobre mais distinctif
+
+STRUCTURE DU CV ÉTUDIANT
+--------------------------
+
+1. EN-TÊTE
+   - Prénom NOM (bien visible)
+   - Intitulé du poste recherché (ex : "Étudiant en Informatique | Recherche Stage PFE")
+   - Coordonnées : téléphone, email professionnel, ville, profil LinkedIn
+   - Email : utilisez une adresse sérieuse (prenom.nom@email.com — pas de pseudo fantaisiste)
+
+2. FORMATION
+   - Indiquer en premier si vous avez peu d'expérience
+   - Nom de l'établissement, diplôme préparé, dates (format : 2022–2025)
+   - Mentionner les matières clés ou projets académiques importants
+   - Inclure les certifications et formations complémentaires
+
+3. EXPÉRIENCES PROFESSIONNELLES
+   - Stages précédents, jobs étudiants, missions freelance
+   - Format : Poste | Entreprise | Ville | Dates
+   - 2 à 4 bullet points décrivant les missions et résultats
+   - Utiliser des verbes d'action : "Développé", "Conçu", "Analysé", "Géré", "Coordonné"
+   - Quantifier quand possible : "Réduction des délais de traitement de 20%"
+
+4. COMPÉTENCES TECHNIQUES
+   - Langages de programmation (Python, Java, JavaScript, etc.)
+   - Logiciels et outils (Excel, AutoCAD, SPSS, Adobe Suite, etc.)
+   - Frameworks et technologies (React, Django, TensorFlow, etc.)
+   - Bases de données (MySQL, MongoDB, PostgreSQL, etc.)
+
+5. COMPÉTENCES LINGUISTIQUES
+   - Langue maternelle + langues étrangères
+   - Indiquer le niveau : débutant, intermédiaire, avancé, courant, bilingue
+   - Certifications officielles si disponibles (TOEIC, DELF, IELTS)
+
+6. PROJETS PERSONNELS ET ACADÉMIQUES
+   - Très important pour les étudiants manquant d'expérience
+   - Projet de fin de module, application développée, compétition académique
+   - Lien vers GitHub ou portfolio si disponible
+
+7. CENTRES D'INTÉRÊT ET ACTIVITÉS EXTRASCOLAIRES
+   - Activités pertinentes : associations, bénévolat, compétitions
+   - Éviter les généralités comme "voyages" ou "musique" sans précision
+   - Mettez en avant les activités qui reflètent des qualités (leadership, créativité)
+
+CONSEILS DE RÉDACTION
+----------------------
+- Adapter le CV pour chaque offre en mettant en avant les compétences pertinentes
+- Utiliser des mots-clés du secteur et de l'offre d'emploi
+- Éviter les fautes d'orthographe (faites relire par quelqu'un)
+- Ne jamais mentir sur ses compétences ou expériences
+- Mettre à jour le CV régulièrement
+
+ERREURS FRÉQUENTES À ÉVITER
+-----------------------------
+- CV de plus d'une page pour un étudiant
+- Adresse email non professionnelle
+- Photo de mauvaise qualité ou inappropriée
+- Manque de dates précises
+- Listes de compétences sans niveau indiqué
+- Informations inutiles (nationalité, état civil selon le pays)
+- Mise en page trop chargée ou illisible
+
+OUTILS RECOMMANDÉS POUR CRÉER SON CV
+--------------------------------------
+- Canva : modèles visuels attractifs
+- Microsoft Word / Google Docs : classique et professionnel
+- Overleaf (LaTeX) : idéal pour les profils techniques
+- Resume.io / Zety : générateurs en ligne guidés
+- Europass : format standardisé pour l'Europe

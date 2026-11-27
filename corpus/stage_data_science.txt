@@ -1,0 +1,104 @@
+STAGE EN DATA SCIENCE
+======================
+
+La Data Science est l'un des domaines les plus attractifs et les plus demandés du moment. Un stage dans ce secteur peut ouvrir de nombreuses portes.
+
+QU'EST-CE QUE LA DATA SCIENCE ?
+---------------------------------
+La Data Science (ou science des données) est un domaine interdisciplinaire qui utilise des méthodes scientifiques, des algorithmes et des processus pour extraire de la connaissance et des insights à partir de données structurées et non structurées. Elle combine statistiques, informatique et expertise métier.
+
+SECTEURS QUI RECRUTENT EN DATA SCIENCE
+----------------------------------------
+- Finance et banques (détection de fraude, scoring crédit)
+- Santé (analyse médicale, prédiction des maladies)
+- E-commerce et retail (recommandation produits, prévision des ventes)
+- Transport et logistique (optimisation des routes)
+- Marketing digital (segmentation client, analyse comportementale)
+- Télécommunications (analyse de réseau, churn prediction)
+- Industrie (maintenance prédictive)
+
+COMPÉTENCES TECHNIQUES ATTENDUES
+----------------------------------
+
+Programmation :
+- Python (indispensable) : maîtrise de base solide
+- R (un plus selon les entreprises)
+- SQL : obligatoire pour interroger des bases de données
+- Notions de Bash/terminal Linux
+
+Librairies Python essentielles :
+- Pandas : manipulation et nettoyage de données
+- NumPy : calcul numérique
+- Matplotlib / Seaborn : visualisation de données
+- Scikit-learn : machine learning classique (régression, classification, clustering)
+- Jupyter Notebook / Google Colab : environnement de travail courant
+
+Statistiques et mathématiques :
+- Statistiques descriptives (moyenne, médiane, variance, distribution)
+- Probabilités de base
+- Régression linéaire et logistique
+- Test d'hypothèse, intervalles de confiance
+- Algèbre linéaire (matrices, vecteurs) — surtout pour le deep learning
+
+Machine Learning :
+- Algorithmes supervisés : régression, arbres de décision, Random Forest, SVM, XGBoost
+- Algorithmes non supervisés : K-Means, DBSCAN, PCA
+- Évaluation des modèles : accuracy, precision, recall, F1-score, AUC-ROC
+- Validation croisée (cross-validation)
+- Gestion du surapprentissage (overfitting)
+
+Deep Learning (niveau avancé) :
+- Notions de réseaux de neurones
+- TensorFlow ou PyTorch (notions de base)
+- CNN (images), RNN/LSTM (séquences), Transformers (NLP)
+
+Outils de visualisation :
+- Tableau ou Power BI (très demandé en entreprise)
+- Plotly / Dash (dashboards interactifs en Python)
+- Matplotlib / Seaborn (visualisation analytique)
+
+MISSIONS TYPIQUES EN STAGE DATA SCIENCE
+-----------------------------------------
+- Collecte et nettoyage de données (data cleaning) — souvent 60 à 80% du temps réel
+- Analyse exploratoire des données (EDA : Exploratory Data Analysis)
+- Construction et évaluation de modèles prédictifs
+- Visualisation des résultats et création de dashboards
+- Automatisation de tâches d'analyse avec Python
+- Rédaction de rapports et présentation des résultats à des équipes non techniques
+- Participation à des réunions de définition des besoins métier
+
+PROJETS ACADÉMIQUES À VALORISER
+---------------------------------
+Avant le stage, avoir des projets sur GitHub ou Kaggle :
+- Projet d'analyse exploratoire sur un dataset public (Titanic, Iris, etc.)
+- Modèle de classification ou régression documenté
+- Projet NLP simple (analyse de sentiments)
+- Participation à une compétition Kaggle (même sans victoire, c'est valorisant)
+- Visualisations réalisées avec Matplotlib ou Tableau
+
+COMMENT SE PRÉPARER
+--------------------
+1. Maîtriser Python + Pandas + Scikit-learn
+2. Suivre un projet de bout en bout : données brutes → modèle → interprétation
+3. Pratiquer sur Kaggle (datasets publics, compétitions)
+4. Comprendre les bases statistiques (très important !)
+5. Apprendre à présenter ses résultats clairement à des non-techniciens
+6. Se familiariser avec SQL
+
+RESSOURCES D'APPRENTISSAGE
+----------------------------
+- Kaggle Learn (gratuit, pratique)
+- Coursera : Machine Learning Specialization (Andrew Ng)
+- Fast.ai (deep learning pratique et accessible)
+- StatQuest (YouTube, statistiques et ML expliqués)
+- Towards Data Science (blog Medium)
+- OpenClassrooms Data Scientist (en français)
+
+CONSEILS POUR RÉUSSIR UN STAGE DATA SCIENCE
+---------------------------------------------
+- Bien comprendre le problème métier avant de modéliser
+- Ne pas négliger le nettoyage et la compréhension des données
+- Documenter chaque étape de votre analyse (notebooks clairs et commentés)
+- Rester humble sur les résultats : les modèles ont toujours des limites
+- Apprendre à communiquer les résultats à des non-techniciens
+- Versionner votre code avec Git comme pour tout projet informatique

@@ -1,0 +1,115 @@
+GESTION DU TEMPS EN STAGE
+==========================
+
+La gestion du temps est une compétence professionnelle essentielle que le stage permet de développer. Voici comment organiser votre temps efficacement en entreprise.
+
+POURQUOI LA GESTION DU TEMPS EST CRUCIALE EN STAGE
+----------------------------------------------------
+- Les délais sont réels et ont des impacts concrets (contrairement aux projets académiques)
+- Plusieurs tâches peuvent arriver simultanément
+- Vous devez rendre des comptes régulièrement à votre maître de stage
+- Une bonne gestion du temps reflète votre sérieux et votre professionnalisme
+- C'est une soft skill très valorisée par les recruteurs
+
+COMPRENDRE LE RYTHME DE L'ENTREPRISE
+--------------------------------------
+Dès les premières journées, observez :
+- Les réunions récurrentes (daily, hebdomadaire, mensuelle)
+- Les deadlines importantes de l'équipe ou du projet
+- Les horaires de travail habituels et la culture (présentéisme ou flexibilité)
+- Les pics d'activité selon les périodes de l'année
+
+OUTILS DE GESTION DU TEMPS
+----------------------------
+
+Outils numériques :
+- Trello : tableaux Kanban pour organiser ses tâches
+- Notion : espace de travail polyvalent (notes, tâches, calendrier)
+- Asana / Jira : gestion de projets (souvent déjà en place dans l'entreprise)
+- Google Calendar / Outlook : gestion des réunions et rappels
+- Todoist : liste de tâches simple et efficace
+
+Outils analogiques :
+- Agenda papier (certains professionnels préfèrent)
+- Post-its pour les tâches urgentes visibles
+- Tableau blanc pour les projets en cours
+
+MÉTHODES DE PRIORISATION
+--------------------------
+
+La Matrice d'Eisenhower :
+Classez vos tâches selon 4 quadrants :
+- Urgent ET Important → Faites MAINTENANT
+- Important mais pas urgent → Planifiez
+- Urgent mais pas important → Déléguez si possible
+- Ni urgent ni important → Éliminez ou reportez
+
+La méthode MoSCoW :
+- Must have : absolument nécessaire
+- Should have : important mais pas critique
+- Could have : si le temps le permet
+- Won't have : reporté à plus tard
+
+La règle des 3 tâches prioritaires :
+Chaque matin, identifiez les 3 tâches qui auront le plus d'impact si elles sont terminées dans la journée. Commencez par celles-là.
+
+STRUCTURER SA JOURNÉE DE STAGE
+--------------------------------
+Matin (énergie maximale) :
+- Traiter les tâches complexes nécessitant concentration et créativité
+- Rédiger du code, de l'analyse ou du contenu important
+
+Milieu de journée :
+- Réunions et échanges avec l'équipe
+- Tâches collaboratives nécessitant de l'interaction
+
+Après-midi :
+- Tâches de suivi, vérification, tests
+- Rédaction d'emails et comptes rendus
+- Répondre aux demandes de l'équipe
+
+Fin de journée (15 dernières minutes) :
+- Faire le point sur l'avancement du jour
+- Préparer la liste des tâches du lendemain
+- Archiver et organiser ses fichiers
+
+GÉRER LES INTERRUPTIONS
+------------------------
+Les interruptions sont fréquentes en entreprise :
+- Apprenez à dire "Je reviens vers toi dans 30 minutes" quand vous êtes concentré
+- Regroupez les questions non urgentes pour les poser en une seule fois
+- Utilisez des signaux discrets (casque audio) pour signaler votre concentration
+- Planifiez des plages de travail sans interruption pour les tâches complexes
+
+RESPECTER LES DÉLAIS
+--------------------
+- Clarifiez la deadline dès qu'une tâche vous est assignée
+- Si vous anticipez un retard, signalez-le AVANT que la deadline soit dépassée (jamais après)
+- Sous-promettre et sur-livrer : donnez-vous une marge de sécurité
+- Découpez les grandes tâches en sous-étapes avec des mini-deadlines personnelles
+
+TENIR UN JOURNAL DE BORD
+--------------------------
+Tenez un journal quotidien du stage :
+- Tâches réalisées chaque jour
+- Difficultés rencontrées et solutions trouvées
+- Questions à poser à votre tuteur
+- Apprentissages et découvertes
+
+Ce journal sera précieux pour rédiger votre rapport de stage et préparer la soutenance.
+
+ÉQUILIBRE TRAVAIL / APPRENTISSAGE
+-----------------------------------
+En stage, vous êtes là pour apprendre :
+- N'hésitez pas à prendre du temps pour lire la documentation
+- Consacrez du temps à comprendre le code ou les processus existants
+- Investissez du temps dans les échanges avec les collègues expérimentés
+- Cet investissement initial est rentable sur le long terme
+
+CONSEILS FINAUX
+---------------
+- Commencez tôt dans la journée pour anticiper les imprévus
+- Gardez votre espace de travail (physique et numérique) organisé
+- Apprenez à estimer le temps nécessaire à chaque tâche (et améliorez vous)
+- Soyez honnête sur votre charge de travail avec votre tuteur
+- Prenez des vraies pauses — elles améliorent la productivité

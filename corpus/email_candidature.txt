@@ -1,0 +1,91 @@
+RÉDIGER UN EMAIL DE CANDIDATURE EFFICACE
+==========================================
+
+L'email de candidature est souvent le premier contact avec une entreprise. Il doit être professionnel, concis et donner envie au recruteur d'ouvrir votre CV et votre lettre de motivation.
+
+STRUCTURE D'UN EMAIL DE CANDIDATURE
+-------------------------------------
+
+OBJET DE L'EMAIL
+L'objet est crucial — il détermine si l'email sera ouvert ou ignoré.
+Format recommandé : "Candidature Stage [Domaine] – [Votre Prénom NOM] – [Durée]"
+Exemples :
+- "Candidature Stage PFE Développement Web – Ahmed BENALI – 6 mois"
+- "Candidature Stage Data Science – Sara IDRISSI – Bac+4 – Disponible mars 2025"
+- "Candidature spontanée Stage Cybersécurité – Youssef AMRANI"
+
+CORPS DE L'EMAIL
+Longueur idéale : 150 à 250 mots (concis et lisible sur mobile)
+
+---
+
+Bonjour [Prénom NOM du recruteur] / Madame, Monsieur,
+
+[ACCROCHE – 2 lignes]
+Étudiant(e) en [Formation] à [Établissement], je me permets de vous adresser ma candidature pour un stage de [durée] en [domaine], idéalement à partir du [date].
+
+[VALEUR AJOUTÉE – 3 à 4 lignes]
+Au cours de ma formation, j'ai développé des compétences en [compétence 1], [compétence 2] et [compétence 3]. Mon projet [nom du projet ou expérience] m'a permis de [résultat concret]. Je suis particulièrement intéressé(e) par [quelque chose de spécifique à l'entreprise : technologie, secteur, projet récent].
+
+[PIÈCES JOINTES – 1 ligne]
+Vous trouverez en pièces jointes mon CV et ma lettre de motivation.
+
+[APPEL À L'ACTION – 2 lignes]
+Je reste disponible pour un entretien à votre convenance. N'hésitez pas à me contacter au [numéro] ou par retour d'email.
+
+Cordialement,
+[Prénom NOM]
+[Téléphone]
+[Email]
+[Lien LinkedIn ou portfolio si pertinent]
+
+---
+
+CONSEILS SUR LES PIÈCES JOINTES
+---------------------------------
+- Nommer correctement les fichiers : "CV_PrenomNom.pdf" et "LM_PrenomNom.pdf"
+- Toujours en format PDF (pas en Word, qui peut se déformer)
+- Taille maximale recommandée : 2 Mo par fichier
+- Vérifier que les fichiers s'ouvrent correctement avant d'envoyer
+
+ADAPTER SON EMAIL SELON LE CONTEXTE
+-------------------------------------
+
+Email en réponse à une offre publiée :
+- Mentionnez explicitement la référence ou le titre de l'offre
+- Montrez que vous avez lu et compris les exigences du poste
+- Personnalisez votre accroche avec un élément de l'offre
+
+Email de candidature spontanée :
+- Expliquez comment vous avez trouvé l'entreprise
+- Démontrez que vous la connaissez (projet récent, secteur)
+- Soyez plus proactif dans votre demande d'entretien
+
+Email de relance :
+- À envoyer 7 à 10 jours après la candidature initiale
+- Court et poli, ne jamais être insistant
+- Rappeler simplement votre candidature et réaffirmer votre intérêt
+
+EXEMPLE D'EMAIL DE RELANCE
+----------------------------
+Objet : Relance – Candidature Stage Développement Web – Ahmed BENALI
+
+Bonjour Madame DUPONT,
+
+Je me permets de revenir vers vous concernant ma candidature pour un stage en développement web, envoyée le [date]. Je reste très motivé par l'opportunité de rejoindre [Nom de l'entreprise] et souhaite savoir si vous avez pu prendre connaissance de mon dossier.
+
+Je reste disponible pour tout échange à votre convenance.
+
+Cordialement,
+Ahmed BENALI
+06 XX XX XX XX
+
+ERREURS À ÉVITER
+-----------------
+- Objet vague ou absent ("stage", "candidature")
+- Email trop long (plus de 300 mots)
+- Pièces jointes absentes ou mal nommées
+- Fautes d'orthographe (toujours relire 2 fois)
+- Ton trop familier ou trop obséquieux
+- Envoyer sans personnaliser (même erreur que pour la lettre de motivation)
+- Envoyer depuis une adresse email non professionnelle

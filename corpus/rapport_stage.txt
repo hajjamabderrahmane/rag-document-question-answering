@@ -1,0 +1,129 @@
+LE RAPPORT DE STAGE : GUIDE COMPLET
+=====================================
+
+Le rapport de stage est un document académique qui rend compte de l'expérience vécue en entreprise. C'est une pièce importante dans l'évaluation du stage, souvent notée et parfois publiée dans les archives universitaires.
+
+OBJECTIFS DU RAPPORT DE STAGE
+-------------------------------
+- Démontrer votre capacité d'analyse et de synthèse
+- Présenter le travail réalisé de manière structurée
+- Faire le lien entre théorie académique et pratique professionnelle
+- Constituer une trace écrite de votre expérience
+- Préparer et structurer votre soutenance orale
+
+DIFFÉRENTS NIVEAUX DE RAPPORT
+-------------------------------
+1. Rapport de stage court (stage d'observation / initiation)
+   - 10 à 20 pages
+   - Contenu : présentation entreprise, activités observées/réalisées, bilan personnel
+
+2. Rapport de stage intermédiaire (Bac+2 à Bac+3)
+   - 20 à 40 pages
+   - Contenu : plus détaillé, inclut une analyse et des recommandations
+
+3. Rapport de PFE (Bac+4 à Bac+5 / Ingénieurs)
+   - 40 à 100 pages
+   - Contenu : rigoureux, academic, inclut état de l'art, méthodologie, résultats
+
+STRUCTURE STANDARD DU RAPPORT DE STAGE
+-----------------------------------------
+
+PAGE DE GARDE
+- Titre du rapport
+- Prénom et NOM de l'étudiant
+- Nom de l'établissement et du programme
+- Nom de l'entreprise et logo
+- Nom du maître de stage et de l'encadrant académique
+- Période du stage
+- Année académique
+
+REMERCIEMENTS (1 page)
+- Remercier : maître de stage, équipe, encadrant académique, famille
+- Ton sincère mais sobre — pas de flatterie excessive
+
+RÉSUMÉ / ABSTRACT (facultatif selon niveau)
+- Résumé en français (150–200 mots)
+- Résumé en anglais (pour les niveaux Bac+4 et plus)
+
+TABLE DES MATIÈRES
+
+LISTE DES FIGURES ET TABLEAUX (si nombreux)
+
+LISTE DES ABRÉVIATIONS (si nécessaire)
+
+INTRODUCTION GÉNÉRALE
+- Contexte général du stage
+- Problématique ou objectif principal
+- Plan du rapport annoncé
+
+CHAPITRE 1 : PRÉSENTATION DE L'ORGANISME D'ACCUEIL
+- Historique et création
+- Activité principale et secteur d'activité
+- Organigramme (avec votre positionnement)
+- Chiffres clés (effectifs, chiffre d'affaires si public)
+- Outils et technologies utilisés
+
+CHAPITRE 2 : CONTEXTE ET PROBLÉMATIQUE DU PROJET
+- Contexte dans lequel s'inscrit votre mission
+- Besoin identifié ou problème à résoudre
+- Périmètre de votre intervention
+- Contraintes techniques et organisationnelles
+
+CHAPITRE 3 : ÉTAT DE L'ART / ÉTUDE THÉORIQUE (PFE)
+- Revue des solutions existantes
+- Justification des choix technologiques
+- Cadre théorique utilisé
+
+CHAPITRE 4 : CONCEPTION ET RÉALISATION
+- Méthodologie utilisée (Agile, Scrum, cycle en V...)
+- Architecture ou modèle proposé
+- Développements réalisés avec captures d'écran
+- Difficultés rencontrées et solutions apportées
+
+CHAPITRE 5 : RÉSULTATS ET TESTS
+- Présentation des résultats obtenus
+- Tests réalisés et critères d'évaluation
+- Analyse et interprétation des résultats
+
+CONCLUSION GÉNÉRALE
+- Bilan des réalisations par rapport aux objectifs
+- Apports personnels du stage (techniques et comportementaux)
+- Limites et perspectives d'amélioration
+- Impact sur votre projet professionnel
+
+BIBLIOGRAPHIE / WEBOGRAPHIE
+- Format recommandé : norme APA ou IEEE selon le domaine
+- Distinguer les ouvrages, articles, sites web, documentations techniques
+
+ANNEXES
+- Code source (extraits significatifs)
+- Captures d'écran supplémentaires
+- Documents internes utilisés (avec autorisation)
+- Tableaux de données brutes
+
+CONSEILS DE RÉDACTION
+-----------------------
+Style :
+- Écrire à la première personne du singulier ou en style impersonnel (selon l'établissement)
+- Phrases courtes et claires
+- Vocabulaire technique maîtrisé (ni trop simple, ni du jargon inutile)
+- Transitions fluides entre les parties
+
+Forme :
+- Numéroter toutes les pages
+- Numéroter les figures et tableaux avec légendes
+- Citer toutes les sources (éviter le plagiat)
+- Relire plusieurs fois et faire relire par un tiers
+
+Planning recommandé :
+- Semaine 1-2 : Prendre des notes quotidiennes en stage
+- Milieu du stage : Commencer à rédiger les parties descriptives
+- Dernière semaine du stage : Terminer la rédaction
+- Après le stage : Révision, mise en forme finale, impression
+
+OUTILS RECOMMANDÉS
+-------------------
+- Microsoft Word ou Google Docs (classique)
+- LaTeX / Overleaf (professionnel et précis, recommandé pour ingénieurs)
+- Zotero ou Mendeley (gestion des références bibliographiques)
+- draw.io ou Lucidchart (diagrammes et schémas)

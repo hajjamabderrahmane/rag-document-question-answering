@@ -1,0 +1,12 @@
+# Credentials
+.env
+
+# Archives
+*.rar
+*.zip
+
+# Python virtual environment
+venv/
+.venv/
+
+
